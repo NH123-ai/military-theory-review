@@ -2278,6 +2278,85 @@ dialog.modal-redo {
   gap: 12px;
 }
 
+/* ---------- Glossary ---------- */
+
+.glossary-group {
+  margin: 14px 0;
+  overflow: hidden;
+  background: var(--paper-warm);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+.glossary-group > summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 12px 15px;
+  color: var(--ink);
+  cursor: pointer;
+  font-family: var(--font-serif);
+  font-size: 14px;
+  font-weight: 700;
+  list-style: none;
+}
+
+.glossary-group > summary::-webkit-details-marker {
+  display: none;
+}
+
+.glossary-group > summary::after {
+  content: "收起";
+  color: var(--red);
+  font-family: var(--font-sans);
+  font-size: 10px;
+  font-weight: 400;
+}
+
+.glossary-group:not([open]) > summary::after {
+  content: "展开";
+}
+
+.glossary-group[open] > summary {
+  border-bottom: 1px solid var(--line);
+}
+
+.glossary-list {
+  padding: 2px 15px 10px;
+  column-count: 2;
+  column-gap: 32px;
+}
+
+.glossary-list p {
+  margin: 0;
+  padding: 10px 0;
+  border-bottom: 1px dashed var(--line);
+  break-inside: avoid;
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.72;
+}
+
+.glossary-list p:last-child {
+  border-bottom: 0;
+}
+
+.glossary-list b {
+  display: block;
+  margin-bottom: 2px;
+  color: var(--ink);
+  font-family: var(--font-serif);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+@media (max-width: 760px) {
+  .glossary-list {
+    column-count: 1;
+  }
+}
+
 /* ---------- To top / toast ---------- */
 
 .to-top {
