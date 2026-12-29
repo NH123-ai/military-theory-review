@@ -1,0 +1,1627 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="大学军事理论互动复习网页：五章知识提纲、250道精选习题、错题本与错题重做。">
+  <meta name="theme-color" content="#a62229">
+  <title>军事理论 · 复习手册</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <div class="mobile-scrim" id="mobileScrim"></div>
+
+  <aside class="sidebar" id="sidebar" aria-label="复习目录">
+    <div class="brand">
+      <span class="brand-seal" aria-hidden="true">军</span>
+      <div class="brand-copy">
+        <p>课程复习手册</p>
+        <strong>军事理论</strong>
+      </div>
+      <button type="button" class="sidebar-close" id="sidebarClose" aria-label="关闭目录">×</button>
+    </div>
+
+    <nav class="toc" id="toc" aria-label="章节目录">
+      <p class="toc-label">CONTENTS</p>
+      <a class="toc-link is-active" href="#home" data-section-link="home">
+        <span class="toc-index">00</span><span>复习首页</span>
+      </a>
+      <a class="toc-link" href="#ch1" data-section-link="ch1">
+        <span class="toc-index">01</span><span>中国国防</span><span class="toc-count" data-nav-count="1">0/60</span>
+      </a>
+      <a class="toc-link" href="#ch2" data-section-link="ch2">
+        <span class="toc-index">02</span><span>国家安全</span><span class="toc-count" data-nav-count="2">0/39</span>
+      </a>
+      <a class="toc-link" href="#ch3" data-section-link="ch3">
+        <span class="toc-index">03</span><span>军事思想</span><span class="toc-count" data-nav-count="3">0/49</span>
+      </a>
+      <a class="toc-link" href="#ch4" data-section-link="ch4">
+        <span class="toc-index">04</span><span>现代战争</span><span class="toc-count" data-nav-count="4">0/39</span>
+      </a>
+      <a class="toc-link" href="#ch5" data-section-link="ch5">
+        <span class="toc-index">05</span><span>信息化装备</span><span class="toc-count" data-nav-count="5">0/43</span>
+      </a>
+      <a class="toc-link" href="#ch6" data-section-link="ch6">
+        <span class="toc-index">06</span><span>军事技能与法规</span><span class="toc-count" data-nav-count="6">0/20</span>
+      </a>
+      <a class="toc-link" href="#bank" data-section-link="bank">
+        <span class="toc-index">07</span><span>全题库</span><span class="toc-count">250</span>
+      </a>
+      <a class="toc-link" href="#sprint" data-section-link="sprint">
+        <span class="toc-index">08</span><span>考前速记</span>
+      </a>
+    </nav>
+
+    <div class="sidebar-foot">
+      <div class="side-progress-row">
+        <span>学习进度</span>
+        <strong id="sideProgressText">已练 0 / 250</strong>
+      </div>
+      <div class="progress-track" aria-hidden="true">
+        <span class="progress-fill" id="sideProgressFill"></span>
+      </div>
+      <button type="button" class="sidebar-wrongbook" data-open-wrongbook>
+        <span>错题本</span>
+        <span class="count js-wb-count">0</span>
+      </button>
+      <p class="sidebar-note">红色下划线是记忆重点。习题先做，再核对答案。</p>
+      <button type="button" class="reset-link" data-action="reset-progress">清空学习记录</button>
+    </div>
+  </aside>
+
+  <div class="page">
+    <header class="topbar">
+      <button type="button" class="menu-btn" id="menuBtn" aria-label="打开目录" aria-controls="sidebar" aria-expanded="false">☰</button>
+      <div class="topbar-title" id="topbarTitle">复习首页</div>
+      <div class="topbar-actions">
+        <span class="topbar-progress" id="topProgress">进度 0 / 250</span>
+        <button type="button" class="topbar-wrongbook" data-open-wrongbook>
+          <span>错题本</span>
+          <span class="count js-wb-count">0</span>
+        </button>
+      </div>
+    </header>
+
+    <main id="main" tabindex="-1">
+
+      <section id="home" aria-label="复习首页">
+        <div class="hero">
+          <div class="hero-copy">
+            <p class="hero-kicker">大学军事理论 · 期末复习</p>
+            <h1>军事理论<br><span>复习手册</span></h1>
+            <p class="hero-lead">六章知识地图、250 道精选习题、一本可以随时重做的错题本。先建立框架，再逐章攻克，最后用错题完成闭环。</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#ch1">从第一章开始</a>
+              <a class="btn" href="#bank">直接刷题</a>
+              <a class="btn btn-ghost" href="#sprint">考前速记</a>
+            </div>
+            <ul class="hero-meta">
+              <li><strong>6</strong>知识模块</li>
+              <li><strong>250</strong>精选习题</li>
+              <li><strong>5</strong>题型训练</li>
+            </ul>
+          </div>
+          <div class="hero-emblem" aria-hidden="true">
+            <span class="ring-text">REVIEW · 2026</span>
+            <span class="star">★</span>
+            <span class="emblem-word">重点划线</span>
+          </div>
+        </div>
+
+        <div class="home-grid">
+          <section class="panel" aria-labelledby="dashboard-title">
+            <div class="panel-head">
+              <h2 id="dashboard-title">学习仪表盘</h2>
+              <span class="label">PROGRESS</span>
+            </div>
+            <div class="dashboard-stats">
+              <div class="stat">
+                <span class="stat-value" id="statDone">0</span>
+                <span class="stat-label">已练题目</span>
+              </div>
+              <div class="stat">
+                <span class="stat-value" id="statAccuracy">—</span>
+                <span class="stat-label">客观题正确率</span>
+              </div>
+              <div class="stat">
+                <span class="stat-value" id="statWrong">0</span>
+                <span class="stat-label">错题本收藏</span>
+              </div>
+            </div>
+            <div class="dashboard-progress">
+              <div class="progress-label">
+                <span>全站进度</span>
+                <strong id="homeProgressText">已练 0 / 250</strong>
+              </div>
+              <div class="progress-track" aria-hidden="true">
+                <span class="progress-fill" id="homeProgressFill"></span>
+              </div>
+            </div>
+            <div class="chapter-progress-list" id="chapterProgress" aria-label="各章进度"></div>
+          </section>
+
+          <section class="panel" aria-labelledby="changes-title">
+            <div class="panel-head">
+              <h2 id="changes-title">2024—2026 高频更新</h2>
+              <span class="label">NEW</span>
+            </div>
+            <ol class="latest-list">
+              <li><span><strong>2024.04.19</strong>　撤销战略支援部队番号，调整组建军事航天、网络空间、信息支援、联勤保障四个兵种。</span></li>
+              <li><span><strong>2024.09.21</strong>　修订后的《国防教育法》施行，共 6 章 42 条。</span></li>
+              <li><span><strong>2025.04.01</strong>　修订后的《内务条令》《纪律条令》《队列条令》施行。</span></li>
+              <li><span><strong>2025.11.05</strong>　我国第一艘电磁弹射型航空母舰福建舰入列。</span></li>
+              <li><span><strong>2026.10.01</strong>　修订后的《国防动员法》施行，共 14 章 82 条。</span></li>
+            </ol>
+            <div class="quick-links">
+              <a class="quick-link" href="#ch1"><span>第一章<strong>中国国防</strong></span><span class="arrow">→</span></a>
+              <a class="quick-link" href="#ch2"><span>第二章<strong>国家安全</strong></span><span class="arrow">→</span></a>
+              <a class="quick-link" href="#bank"><span>专项训练<strong>全题库</strong></span><span class="arrow">→</span></a>
+              <a class="quick-link" href="#sprint"><span>临考抢分<strong>考前速记</strong></span><span class="arrow">→</span></a>
+            </div>
+          </section>
+        </div>
+
+        <div class="method-grid" aria-label="复习方法">
+          <article class="method-card">
+            <span class="method-no">1</span>
+            <h3>搭框架</h3>
+            <p>按章节顺序读一遍提纲，先记住每章的主线与层级，再往框架里填概念、分类和示例。</p>
+          </article>
+          <article class="method-card">
+            <span class="method-no">2</span>
+            <h3>刷随堂练</h3>
+            <p>每章有两组随堂检验。客观题点击确定立即校对，主观题先回忆再点“显示答案”。</p>
+          </article>
+          <article class="method-card">
+            <span class="method-no">3</span>
+            <h3>收错题</h3>
+            <p>做错的、易混的、主观题没答全的，手动加入错题本；隔天打开“错题重做”再做一遍。</p>
+          </article>
+        </div>
+
+        <div class="home-grid">
+          <section class="panel" aria-labelledby="exam-title">
+            <div class="panel-head">
+              <h3 id="exam-title">模拟卷结构参考</h3>
+              <span class="label">75 MIN · 100 PTS</span>
+            </div>
+            <ul class="exam-strip">
+              <li><strong>单项选择题</strong>20 题 × 2 分 = 40 分</li>
+              <li><strong>多项选择题</strong>10 题 × 2 分 = 20 分</li>
+              <li><strong>判断题</strong>10 题 × 1 分 = 10 分</li>
+              <li><strong>简答题</strong>3 题 × 10 分 = 30 分</li>
+            </ul>
+            <p class="table-note" style="margin-top:14px;margin-bottom:0;">以上为资料包中两套模拟卷的结构，各校题型、分值与考试范围可能不同，以任课教师通知为准。</p>
+          </section>
+
+          <section class="panel" aria-labelledby="howto-title">
+            <div class="panel-head">
+              <h3 id="howto-title">使用说明</h3>
+              <span class="label">HOW TO USE</span>
+            </div>
+            <ul class="home-usage" style="margin:0;padding-left:1.25em;color:var(--muted);font-size:12px;line-height:1.85;">
+              <li><span class="key">红色下划线</span>是最该记住的关键词、数字和判断句。</li>
+              <li>每章末尾有“随堂检验”；想专项刷题，用左侧“全题库”按题型、章节、状态筛选。</li>
+              <li>每道题的右上角都能手动<span class="key">加入错题本</span>；错题本入口固定在顶部和左侧栏。</li>
+              <li>错题本里的“错题重做”会把所有错题合并成一张可以作答的试卷。</li>
+            </ul>
+          </section>
+        </div>
+
+        <div class="usage-note">
+          <strong>资料说明：</strong>本页依据工作区内的五章复习提纲（资料标注更新至 2026 年 11 月）、100 道单选、40 道多选、50 道判断、30 道简答、10 道论述、两套模拟卷、军事技能提纲及课程笔记整理。重复题目已合并，另补充 20 道军事技能与法规题。原 PDF 资料不随网站公开；若学校教材与最新法规、政策表述不一致，请以任课教师和现行法规为准。
+        </div>
+      </section>
+
+      <section id="ch1" class="page-section" aria-labelledby="ch1-title">
+        <header class="chapter-head">
+          <p class="section-kicker">CHAPTER 01 · NATIONAL DEFENSE</p>
+          <h2 id="ch1-title"><span class="chapter-no">01</span>中国国防</h2>
+          <p class="chapter-lead">国防是国家的防务，也是每一个公民的安全底线。本章主线：国防概念与类型 → 历史启示 → 法规与权利义务 → 领导体制与武装力量 → 人民军队 → 国防动员 → 国防政策。</p>
+          <div class="chapter-meta">
+            <span class="meta-chip">60 道题</span>
+            <span class="meta-chip">国防法规</span>
+            <span class="meta-chip">武装力量</span>
+            <span class="meta-chip">国防动员</span>
+          </div>
+          <nav class="chapter-toc" aria-label="本章目录">
+            <span class="toc-label">本章目录</span>
+            <a href="#ch1-1">国防的内涵</a>
+            <a href="#ch1-2">类型与现代特征</a>
+            <a href="#ch1-3">国防历史与启示</a>
+            <a href="#ch1-4">国防法规与公民权利义务</a>
+            <a href="#ch1-5">领导体制与武装力量</a>
+            <a href="#ch1-6">人民军队</a>
+            <a href="#ch1-7">国防动员</a>
+            <a href="#ch1-8">国防建设目标与政策</a>
+          </nav>
+        </header>
+
+        <article class="prose">
+          <h3 id="ch1-1"><span class="sec-no">1.1</span>国防的内涵与基本要素</h3>
+          <p><span class="key">国防</span>即国家的防务，是指国家为防备和抵抗侵略，制止武装颠覆和分裂，保卫国家主权、统一、领土完整、安全和发展利益所进行的军事活动，以及与军事有关的政治、经济、外交、科技、教育等方面的活动。国防是国家生存与发展的安全保障。</p>
+          <div class="callout callout--red">
+            <span class="callout-title">背诵抓手</span>
+            <p>对象：<span class="key">外敌侵略、武装颠覆、分裂</span>；目的：<span class="key">主权、统一、领土完整、安全、发展利益</span>；手段：以<span class="key">军事手段</span>为主，同时涉及政治、经济、外交、科技、教育等；基本内容：<span class="key">国防建设</span>与<span class="key">国防斗争</span>。</p>
+          </div>
+          <ul>
+            <li><strong>行为主体：</strong>国防活动的行为主体通常是<span class="key">国家</span>，国家是国防活动的实行者。</li>
+            <li><strong>基本职能：</strong>捍卫国家主权、保卫领土完整、保证人民生活安全、防止外来武装侵略和颠覆。</li>
+            <li><strong>主权：</strong>主权是<span class="key">国家存在的根本标志</span>；领土完整是指由主权支配的陆地、水域、底土和上空完整统一。</li>
+            <li><strong>国防的兴衰：</strong>国防的兴衰与国家政治、经济、军事状况密切相关，不是单纯的军力比较。</li>
+          </ul>
+          <p class="small">注意：国防不只是军队的事。国防教育活动、兵役登记、保护国防设施、保守国防秘密、支持国防建设，都与普通公民有关。</p>
+
+          <h3 id="ch1-2"><span class="sec-no">1.2</span>国防类型与现代国防的特征</h3>
+          <p>国家的社会制度和政策决定国防的性质与目标。按国防基本类型，可分为扩张型、自卫型、联盟型和中立型四类。</p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>类型</th><th>核心特征</th><th>记忆点</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>扩张型</td><td>奉行霸权主义，把本国安全建立在别国屈服的基础上，推行“先发制人”。</td><td>干涉、渗透、颠覆、侵略</td></tr>
+                <tr><td>自卫型</td><td>以防止外敌侵略为目的，主要依靠本国力量，争取国际同情和支持。</td><td><span class="key">我国属于自卫型</span></td></tr>
+                <tr><td>联盟型</td><td>以结盟形式联合相关国家进行集体防卫；有一元体系与多元体系之分。</td><td>盟主型、伙伴型</td></tr>
+                <tr><td>中立型</td><td>奉行和平中立政策，制定总体防御战略；有的不设防，有的实行全民防卫式武装中立。</td><td>中小发达国家常见</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <h4>现代国防的五个特征</h4>
+          <ul>
+            <li><strong>内涵更丰富：</strong>既包括国家政治利益实体的安全，也包括经济利益实体的安全。</li>
+            <li><strong>斗争形式多样化：</strong>军事武力仍是基本形式，但政治、经济、外交、科技、信息等手段综合运用。</li>
+            <li><strong>目标体系层次多：</strong>按范围可分为自卫目标、区域目标和全球目标等。</li>
+            <li><strong>抗衡指标是综合国力：</strong>现代国防是综合国力的抗衡，不能只比较军队人数或单件武器。</li>
+            <li><strong>战争潜力转化复杂：</strong>平时潜力要经过动员、组织与转换，才能成为战时作战实力。</li>
+          </ul>
+          <div class="callout">
+            <span class="callout-title">易混辨析</span>
+            <p>“国防类型”回答的是<span class="key">自卫型还是扩张型</span>；“国防政策”回答的是<span class="key">防御性还是扩张性</span>。我国国防属于自卫型，奉行防御性国防政策，二者角度不同但不能混淆。</p>
+          </div>
+
+          <h3 id="ch1-3"><span class="sec-no">1.3</span>中国国防历史与启示</h3>
+          <p>中国古代国防从公元前 21 世纪夏朝建立持续到 1840 年鸦片战争，历经近四千年；近代国防则呈现<span class="key">孱弱、衰败和屈辱</span>的特征。</p>
+          <ul class="timeline">
+            <li><time>夏商西周</time>国防思想孕育萌生，强调“师出有名”、德胜为先、从严治军、重计尚谋。</li>
+            <li><time>秦</time>统一六国，北筑长城、南征百越，形成统一国家的边防格局。</li>
+            <li><time>汉</time>北击匈奴，屯田戍边，经营西域，开辟中西交流通道。</li>
+            <li><time>唐</time>推行府兵制，驿站发达，国防强盛；安史之乱后由盛转衰。</li>
+            <li><time>宋</time>强干弱枝、重文轻武，边防积弱，财政与军事负担沉重。</li>
+            <li><time>明</time>重视海防与长城防御，戚继光等将领抗倭；后期海防废弛。</li>
+            <li><time>清</time>前期统一疆域、巩固边防；后期闭关自守、武备废弛，在列强侵略下屡战屡败。</li>
+          </ul>
+          <p>1840 年后的近代中国，先后经历鸦片战争、第二次鸦片战争、中法战争、甲午中日战争、八国联军侵华战争等侵略战争，主权不断丧失。1911 年辛亥革命推翻清朝统治，但没有改变中国任人宰割的局面；抗日战争是近代以来中国人民反抗外敌入侵第一次取得完全胜利的民族解放战争；1949 年中华人民共和国成立，国防建设进入新阶段。</p>
+          <div class="callout callout--ink">
+            <span class="callout-title">国防历史的六条启示</span>
+            <ul>
+              <li>国家的<span class="key">政治状况</span>决定国防兴衰，政治开明是国防巩固的根本。</li>
+              <li>国家的<span class="key">经济实力</span>是国防的坚强后盾，强兵必先富国。</li>
+              <li>必须建设一支强大的<span class="key">国家常备军</span>。</li>
+              <li>武器装备的优劣是影响国防强弱的重要因素，但<span class="key">人</span>是战争胜负的决定因素。</li>
+              <li><span class="key">国家统一、民族团结</span>是国防强大的关键。</li>
+              <li>全民的<span class="key">国防意识</span>是强大国防的精神根基。</li>
+            </ul>
+          </div>
+          <blockquote>国虽大，好战必亡；天下虽安，忘战必危。</blockquote>
+
+          <h3 id="ch1-4"><span class="sec-no">1.4</span>国防法规体系与公民权利义务</h3>
+          <p>国防法规体系是由各个层次和各个方面国防法律规范组成的有机整体。纵向看，依据立法权限可分为五个层次：</p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>层次</th><th>制定机关</th><th>重点</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>宪法</td><td>全国人民代表大会</td><td>根本大法，国防条款居<span class="key">最高地位</span></td></tr>
+                <tr><td>基本国防法律</td><td>全国人民代表大会</td><td>《国防法》《兵役法》等</td></tr>
+                <tr><td>国防法律</td><td>全国人大常委会</td><td>制定下位国防法规的主要依据</td></tr>
+                <tr><td>国防法规</td><td>国务院、中央军委单独或联合</td><td>就执行国防法律的原则作具体规定</td></tr>
+                <tr><td>国防规章</td><td>国务院部门、军委机关、战区、军兵种等</td><td>国防行政规章、军事规章</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <h4>基本特征</h4>
+          <ul>
+            <li>具有法律的一般特性：鲜明的阶级性、高度的权威性、严格的强制性、普遍的适用性和相对的稳定性。</li>
+            <li><strong>调整对象的军事性：</strong>调整国防和武装力量建设领域的各种社会关系。</li>
+            <li><strong>公开程度的有限性：</strong>涉及国防秘密的内容不能完全公开。</li>
+            <li><strong>司法适用的优先性：</strong>在符合效力规则的前提下，特别规定优先于一般规定。</li>
+            <li><strong>处罚措施的严厉性：</strong>危害国防利益的犯罪处罚较严，<span class="key">战时从重处罚</span>。</li>
+          </ul>
+          <div class="callout">
+            <span class="callout-title">法律适用纠偏</span>
+            <p>不能说“国防法规一律排除普通法律”。同一机关制定的规范，特别规定与一般规定不一致的，适用特别规定；新的规定与旧的规定不一致的，适用新的规定。仍要遵守效力层级和法定程序。</p>
+          </div>
+          <h4>公民的国防义务</h4>
+          <ul>
+            <li>履行<span class="key">兵役义务</span>（公民、组织最重要的一项国防义务）。</li>
+            <li>接受<span class="key">国防教育</span>。</li>
+            <li>保护<span class="key">国防设施</span>。</li>
+            <li>保守<span class="key">国防秘密</span>。</li>
+            <li>支持和协助国防活动。</li>
+          </ul>
+          <h4>公民的国防权利</h4>
+          <ul>
+            <li>对国防建设提出建议。</li>
+            <li>制止、检举危害国防利益的行为。</li>
+            <li>在国防活动中遭受损失，依法获得补偿。</li>
+          </ul>
+          <p class="small"><strong>概念补充：</strong>国防教育是国家为增强公民国防观念和国家安全意识，在全体公民中进行的以爱国主义为核心的与国防和军队有关的思想、知识、技能的普及性教育。国防设施是用于国防目的的工程建筑及设备的统称；国防秘密是关系国家防卫安全与利益、在一定时间内只限一定范围人员知悉的军事或与军事有关的事项。</p>
+          <h4>高频法规速查</h4>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>法律</th><th>首次/修订</th><th>施行时间</th><th>关键数字</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>《国防法》</td><td>1997.03.14 首次通过；2020.12.26 修订</td><td><span class="key">2021.01.01</span></td><td>12 章 73 条</td></tr>
+                <tr><td>《兵役法》</td><td>2021.08.20 修订</td><td><span class="key">2021.10.01</span></td><td>11 章 65 条；义务兵现役 2 年</td></tr>
+                <tr><td>《国防教育法》</td><td>2001.04.28 施行；2024.09.13 修订</td><td><span class="key">2024.09.21</span></td><td>6 章 42 条</td></tr>
+                <tr><td>《国防动员法》</td><td>2010.07.01 首次施行；2026 年修订</td><td><span class="key">2026.10.01</span></td><td>14 章 82 条</td></tr>
+                <tr><td>《反分裂国家法》</td><td>2005.03.14 通过</td><td>公布之日起施行</td><td>反对“台独”分裂势力</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="small">兵役登记：当年 12 月 31 日以前年满 <span class="key">18 周岁</span>的男性公民，按兵役机关安排在当年进行初次兵役登记；<span class="key">登记不等于当年必须入伍</span>。</p>
+
+          <div class="inline-quiz" data-inline-quiz="ch1-a"></div>
+
+          <h3 id="ch1-5"><span class="sec-no">1.5</span>国防领导体制与武装力量</h3>
+          <p><span class="key">中华人民共和国中央军事委员会</span>是最高国家军事机关，负责领导全国武装力量。人民军队坚持中国共产党绝对领导，贯彻<span class="key">军委主席负责制</span>，实行“<span class="key">军委管总、战区主战、军种主建</span>”。</p>
+          <p>五大战区：<span class="key">东部、南部、西部、北部、中部战区</span>。战区主战，军种主建，军委对全军实施集中统一领导。</p>
+          <h4>国防领导职权对应</h4>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>主体</th><th>主要国防职权</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>中共中央</td><td>领导国防事务，坚持党对军队的绝对领导。</td></tr>
+                <tr><td>全国人民代表大会及其常委会</td><td>全国人大是最高国家权力机关；全国人大常委会依法决定全国总动员或者局部动员。</td></tr>
+                <tr><td>国家主席</td><td>根据全国人大及其常委会的决定，发布动员令、宣布战争状态，公布有关国防法律，授予国防方面的勋章和荣誉称号。</td></tr>
+                <tr><td>国务院</td><td>最高国家权力机关的执行机关、最高国家行政机关，领导和管理国防建设。</td></tr>
+                <tr><td>中央军事委员会</td><td>最高国家军事机关，领导全国武装力量。中国共产党中央军委和国家中央军委是一个机构两个名称。</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <h4>我国武装力量构成</h4>
+          <ul class="mnemonic">
+            <li><b>01</b>中国人民解放军（现役部队 + 预备役部队）</li>
+            <li><b>02</b>中国人民武装警察部队</li>
+            <li><b>03</b>民兵</li>
+          </ul>
+          <p>解放军现役部队由 <span class="key">陆军、海军、空军、火箭军</span> 四个军种和 <span class="key">军事航天部队、网络空间部队、信息支援部队、联勤保障部队</span> 四个兵种组成。2024 年 4 月 19 日撤销战略支援部队番号；武警部队和民兵不属于解放军军种。</p>
+          <p class="small">预备役部队是以现役军人为骨干、预备役官兵为基础，按照“军是军、警是警、民是民”的原则，由党中央、中央军委集中统一领导的力量。</p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>军种/兵种</th><th>成立或调整时间</th><th>核心定位</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>陆军</td><td>人民军队 1927.08.01 诞生，建立之初以陆军为主</td><td>解放军的基础，主要在陆地遂行作战任务</td></tr>
+                <tr><td>海军</td><td><span class="key">1949.04.23</span></td><td>战略军种，海上作战行动的主体力量</td></tr>
+                <tr><td>空军</td><td><span class="key">1949.11.11</span></td><td>战略军种，空中作战行动的主体力量</td></tr>
+                <tr><td>火箭军</td><td>由第二炮兵更名而来；第二炮兵 1966.07.01 组建</td><td>战略威慑的核心力量、大国地位的战略支撑</td></tr>
+                <tr><td>军事航天部队</td><td>2024 年 4 月调整组建</td><td>军事航天领域力量</td></tr>
+                <tr><td>网络空间部队</td><td>2024 年 4 月调整组建</td><td>网络空间领域力量</td></tr>
+                <tr><td>信息支援部队</td><td><span class="key">2024 年 4 月</span>调整组建</td><td>信息支援保障力量</td></tr>
+                <tr><td>联勤保障部队</td><td>2016 年组建</td><td>联勤保障力量</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="table-note">战略支援部队成立于 2015 年 12 月 31 日，2024 年 4 月 19 日撤销番号。考试中看到“战略支援部队”要注意历史时点，看到“信息支援部队”要归入<span class="key">兵种</span>而非军种。</p>
+          <ul>
+            <li><strong>陆军兵种：</strong>步兵、装甲兵、炮兵、工程兵、通信兵、防化兵、陆军防空兵、陆军航空兵、电子对抗兵、特种部队等。</li>
+            <li><strong>海军兵种：</strong>潜艇部队、水面舰艇部队、海军航空兵、海军岸防兵、海军陆战队等；下辖北海、东海、南海舰队。</li>
+            <li><strong>空军兵种：</strong>航空兵、地空导弹兵、雷达兵、空降兵、电子对抗兵、气象兵等；下辖五个战区空军和 1 个空降兵军。</li>
+            <li><strong>火箭军特点：</strong>作战指挥权高度集中，实行中央军委、火箭军、导弹基地、导弹旅的指挥体制；遵守不首先使用核武器政策，同时担负常规导弹精确打击任务。</li>
+            <li><strong>武警部队：</strong>1983 年 4 月组建成立，由党中央、中央军委集中统一领导，主要担负执勤、处置突发社会安全事件、反恐、海上维权执法、抢险救援、防卫作战等任务；武警部队执行《兵役法》。</li>
+            <li><strong>民兵：</strong>由不脱产的人民群众组成，是解放军的助手和后备力量；任务是参加社会主义现代化建设，担负战备勤务、保卫边疆、维护社会治安，随时准备参军参战、抵抗侵略。</li>
+          </ul>
+
+          <h3 id="ch1-6"><span class="sec-no">1.6</span>人民军队的发展历程、性质与宗旨</h3>
+          <ul class="timeline">
+            <li><time>1927.08.01</time>南昌起义，人民军队诞生。9 月毛泽东领导湘赣边界秋收起义。</li>
+            <li><time>三湾改编</time>把“支部建在连上”，实行官兵平等和部队民主制度，从组织上保证党对军队的领导。</li>
+            <li><time>抗日战争时期</time>红军和南方八省游击队改编为八路军、新四军；坚持统一领导、精兵简政、整顿三风、发展生产、拥政爱民，形成主力军、地方武装和民兵自卫队三结合的武装力量体制。</li>
+            <li><time>1949 年以来</time>人民军队由革命战争转向和平建设，向革命化、现代化、正规化迈进；改革开放后走中国特色的精兵之路。</li>
+          </ul>
+          <p>人民军队是<span class="key">中国共产党缔造和领导的人民军队</span>，是社会主义国家的军队。它的唯一宗旨是<span class="key">紧紧地和中国人民站在一起，全心全意为人民服务</span>。</p>
+          <ul>
+            <li>人民军队政治工作的三大原则：<span class="key">官兵一致、军民一致、瓦解敌军</span>。</li>
+            <li>党对军队绝对领导是人民军队的建军之本、强军之魂，是人民军队性质宗旨的根本保证。</li>
+            <li>人民军队的使命任务：为巩固党的领导和社会主义制度、捍卫国家主权统一领土完整、维护海外利益、促进世界和平与发展提供战略支撑。</li>
+          </ul>
+          <div class="callout">
+            <span class="callout-title">时间线速记</span>
+            <p>人民军队诞生 1927.08.01 → 海军 1949.04.23 → 空军 1949.11.11 → 第二炮兵 1966.07.01 → 战略支援部队 2015.12.31 → 撤销战略支援部队、调整组建四个兵种 2024.04.19。</p>
+          </div>
+
+          <h3 id="ch1-7"><span class="sec-no">1.7</span>国防动员</h3>
+          <p><span class="key">国防动员</span>是国家为应对战争或其他安全威胁，使社会诸领域的全部或部分由平时状态转入战时状态或紧急状态所进行的活动；早期也称战争动员。</p>
+          <h4>意义与内容</h4>
+          <ul>
+            <li><strong>意义：</strong>增强国防实力、增强国防威慑力、争取战争主动权。</li>
+            <li><strong>内容：</strong>政治动员、人民武装动员、国民经济动员、国防科技动员、人民防空动员、交通运输动员、信息动员。</li>
+            <li><strong>地位：</strong>政治动员是其他各项动员的前提和基础；人民武装动员与作战行动关系最直接；国民经济动员是战争动员的基础。</li>
+          </ul>
+          <h4>组织体制与实施</h4>
+          <ol class="steps">
+            <li>国防动员体制由动员决策机构、动员领导机构、动员协调机构、动员执行机构等组成。</li>
+            <li>平时准备：国防人力、物资、精神、组织、外交准备。</li>
+            <li>组织实施：进行动员决策 → 发布动员令 → 充实动员机构 → 修订动员计划 → 落实动员计划。</li>
+          </ol>
+          <div class="callout callout--red">
+            <span class="callout-title">权限不要记反</span>
+            <p>全国人大常委会依法决定<span class="key">全国总动员或局部动员</span>；国家主席根据全国人大常委会的决定<span class="key">发布动员令</span>、宣布战争状态。按规模分为总动员和局部动员。</p>
+          </div>
+
+          <h3 id="ch1-8"><span class="sec-no">1.8</span>国防建设目标、国防政策与军民融合</h3>
+          <h4>新时代中国国防政策</h4>
+          <ul>
+            <li><strong>根本目标：</strong>坚决捍卫国家主权、安全、发展利益。</li>
+            <li><strong>鲜明特征：</strong>永不称霸、永不扩张、永不谋求势力范围。</li>
+            <li><strong>战略指导：</strong>新时代军事战略方针，贯彻积极防御，坚持防御、自卫、后发制人，强调遏制战争与打赢战争相统一。</li>
+            <li><strong>发展路径：</strong>坚持走中国特色强军之路。</li>
+            <li><strong>世界意义：</strong>服务构建人类命运共同体。</li>
+          </ul>
+          <p>强军新“三步走”：<span class="key">2027 年</span>实现建军一百年奋斗目标；<span class="key">2035 年</span>基本实现国防和军队现代化；<span class="key">本世纪中叶</span>把人民军队建成世界一流军队。</p>
+          <h4>积极防御与军民融合</h4>
+          <ul>
+            <li>积极防御：坚持战略上防御与战役战斗上进攻相统一，坚持“人不犯我、我不犯人；人若犯我、我必犯人”。</li>
+            <li>现代国防观：建设强大国防力量、维护国家总体安全、深化军事安全合作、增强全民国防意识。</li>
+            <li>军民融合：上升为国家战略，目标是形成全要素、多领域、高效益的军民融合深度发展格局。</li>
+            <li>重点领域：武器装备科研生产体系、军队人才培养体系、军队保障体系、国防动员体系；新兴领域：海洋、太空、网络和信息。</li>
+            <li>2026 年“十五五”规划纲要强调加快<span class="key">机械化、信息化、智能化融合发展</span>，不能理解为某一年完全替代另一种形态。</li>
+          </ul>
+          <h4>国防建设的主要成就</h4>
+          <ul>
+            <li>铸造了一支革命化、现代化、正规化的人民军队。</li>
+            <li>形成了门类齐全、综合配套的国防科技工业体系。</li>
+            <li>国防后备力量建设得到长足发展。</li>
+            <li>走出了一条军民融合式发展路子，推动经济建设和国防建设协调发展。</li>
+          </ul>
+          <p class="small">每年 9 月的第三个星期六为<span class="key">全民国防教育日</span>。国防教育是面向全体公民的普及性教育。</p>
+
+          <div class="inline-quiz" data-inline-quiz="ch1-b"></div>
+        </article>
+      </section>
+
+      <section id="ch2" class="page-section" aria-labelledby="ch2-title">
+        <header class="chapter-head">
+          <p class="section-kicker">CHAPTER 02 · NATIONAL SECURITY</p>
+          <h2 id="ch2-title"><span class="chapter-no">02</span>国家安全</h2>
+          <p class="chapter-lead">安全不是只有战争与军队。本章抓住一条主线：总体国家安全观 → 周边与地缘环境 → 新兴领域风险 → 主要国家战略动向 → 国际安全治理。</p>
+          <div class="chapter-meta">
+            <span class="meta-chip">39 道题</span>
+            <span class="meta-chip">总体国家安全观</span>
+            <span class="meta-chip">地缘环境</span>
+            <span class="meta-chip">国际战略</span>
+          </div>
+          <nav class="chapter-toc" aria-label="本章目录">
+            <span class="toc-label">本章目录</span>
+            <a href="#ch2-1">国家安全的内涵与领域</a>
+            <a href="#ch2-2">总体国家安全观</a>
+            <a href="#ch2-3">地缘环境与周边安全</a>
+            <a href="#ch2-4">新兴领域与海外利益</a>
+            <a href="#ch2-5">主要国家国防体制与战略动向</a>
+            <a href="#ch2-6">国际战略形势与全球治理</a>
+          </nav>
+        </header>
+
+        <article class="prose">
+          <h3 id="ch2-1"><span class="sec-no">2.1</span>国家安全的内涵与领域</h3>
+          <p><span class="key">国家安全</span>是指国家政权、主权、统一和领土完整、人民福祉、经济社会可持续发展和国家其他重大利益相对处于没有危险和不受内外威胁的状态，以及保障持续安全状态的能力。</p>
+          <ul>
+            <li>内涵包括两个层面：<span class="key">安全状态</span>与<span class="key">保障持续安全状态的能力</span>。</li>
+            <li>国家安全的主体包括国家政权、主权、统一和领土完整，以及人民福祉、经济社会可持续发展等重大利益。</li>
+            <li>随着国家安全由主权安全扩展到经济、科技、文化、社会、环境、资源等领域，国家安全观念也必须从单一的军事安全转向总体安全。</li>
+          </ul>
+          <h4>国家安全的主要领域</h4>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>领域</th><th>定位或关键词</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>政治安全</td><td><span class="key">国家安全的根本</span>；关系国家政权和制度安全</td></tr>
+                <tr><td>国土安全</td><td>领土与领土主权不受侵犯，国家生存与安全的必要前提</td></tr>
+                <tr><td>军事安全</td><td>维护国家安全的<span class="key">保底手段</span>，包括领土、领海、领空以及网络、太空等新维空间</td></tr>
+                <tr><td>经济安全</td><td><span class="key">国家安全的基础</span>，是核心指向和物质基础</td></tr>
+                <tr><td>文化安全</td><td>确保民族和国家独立与尊严的精神支撑</td></tr>
+                <tr><td>社会安全</td><td>社会有序运行，有效控制违法犯罪、突发事件和灾害</td></tr>
+                <tr><td>科技安全</td><td>科技实力及安全状态关系国家整体竞争力</td></tr>
+                <tr><td>信息安全</td><td>对信息资源的保护，涉及网络、数据等新领域</td></tr>
+                <tr><td>生态安全</td><td>生态系统完整、健康，生存与发展风险最小</td></tr>
+                <tr><td>资源安全</td><td>持续、稳定、及时、足量和经济地获取所需自然资源</td></tr>
+                <tr><td>核安全</td><td>核材料、放射性物质、核电站等安全议题</td></tr>
+                <tr><td>海外利益安全</td><td>海外公民、法人、机构、资产和战略通道等安全</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="small">国家安全领域会随社会发展动态调整，不是固定不变的“12 项”。金融、粮食、网络、数据、人工智能、深海、极地、生物等都应纳入总体国家安全视野。</p>
+
+          <h3 id="ch2-2"><span class="sec-no">2.2</span>总体国家安全观</h3>
+          <p><span class="key">2014 年 4 月 15 日</span>，习近平总书记在中央国家安全委员会第一次会议上首次提出总体国家安全观，强调走出一条中国特色国家安全道路。</p>
+          <div class="callout callout--red">
+            <span class="callout-title">五位一体的安全架构</span>
+            <p>以<span class="key">人民安全</span>为宗旨，以<span class="key">政治安全</span>为根本，以<span class="key">经济安全</span>为基础，以<span class="key">军事科技文化社会安全</span>为保障，以<span class="key">促进国际安全</span>为依托。</p>
+          </div>
+          <ul>
+            <li><strong>系统性：</strong>国家安全是相互联系的有机整体。</li>
+            <li><strong>全面性：</strong>覆盖安全领域、影响因素和维护手段的全面认知与部署。</li>
+            <li><strong>持续性：</strong>维护国家安全是长久之策，不是权宜之计。</li>
+          </ul>
+          <h4>总体国家安全观强调的统筹</h4>
+          <ul class="mnemonic">
+            <li><b>01</b>外部安全与内部安全</li>
+            <li><b>02</b>国土安全与国民安全</li>
+            <li><b>03</b>传统安全与非传统安全</li>
+            <li><b>04</b>自身安全与共同安全</li>
+            <li><b>05</b>发展与安全</li>
+          </ul>
+          <h4>国家安全工作的原则</h4>
+          <ul>
+            <li>坚持党对国家安全工作的<span class="key">绝对领导</span>，这是根本政治原则。</li>
+            <li>坚持法治和保障人权，遵守宪法和法律。</li>
+            <li>坚持维护国家安全与发展相协调。</li>
+            <li>坚持共同安全，推动国际安全合作。</li>
+            <li>坚持预防为主、标本兼治、专群结合。</li>
+            <li>增强忧患意识，坚持底线思维，统筹国内国际两个大局。</li>
+          </ul>
+          <div class="callout">
+            <span class="callout-title">易混概念</span>
+            <p>中国倡导的新安全观核心是“<span class="key">互信、互利、平等、协作</span>”；亚洲安全观强调“<span class="key">共同、综合、合作、可持续</span>”。二者都属于安全观范畴，但表述层次和场合不同。</p>
+          </div>
+
+          <div class="inline-quiz" data-inline-quiz="ch2-a"></div>
+
+          <h3 id="ch2-3"><span class="sec-no">2.3</span>地缘环境与周边安全</h3>
+          <p><span class="key">国家安全环境</span>是指一定时期内周边国家或地区影响本国生存与发展的条件和因素，是制定国防战略的重要依据。</p>
+          <ul>
+            <li><strong>地理特点：</strong>我国陆海兼备，周边国家多，陆地与<span class="key">14 个国家</span>相邻，与 8 个国家的大陆架或 200 海里专属经济区相连接。</li>
+            <li><strong>重要数字：</strong>陆地边界约 2.2 万千米，海岸线总长 1.8 万千米，陆地国土面积约 960 万平方千米，管辖海域面积约 300 万平方千米。</li>
+            <li><strong>战略重点：</strong>陆上边界、海洋权益、台湾问题、海上战略通道和新兴领域安全。</li>
+          </ul>
+          <h4>我国地缘战略环境面临的主要安全压力</h4>
+          <ul>
+            <li>霸权主义、强权政治对我国国家安全构成全面威胁。</li>
+            <li>陆上安全威胁不容乐观，边界领土争端复杂难解。</li>
+            <li>朝鲜半岛问题存在变数，是我国重要战略侧翼。</li>
+            <li>南亚、东南亚总体稳定，但暗藏危机。</li>
+            <li>海上安全环境更趋复杂，东海、南海维权任务艰巨。</li>
+            <li>南海问题涉及“<span class="key">六国七方</span>”的权益争端，已超出主权、资源、通道范畴。</li>
+            <li>海上战略通道安全凸显，关系能源、贸易和海外利益。</li>
+          </ul>
+          <p>台湾问题关系到国家主权和领土完整。坚持一个中国原则和“九二共识”，坚决反对“台独”分裂和外来干涉，推动两岸关系和平发展、推进祖国统一进程。</p>
+          <p class="small">分析周边安全环境时，要区分长期结构性因素与阶段性变化，不能只凭某一个事件或某一时期的教材判断下永久结论。</p>
+
+          <h3 id="ch2-4"><span class="sec-no">2.4</span>新兴领域与海外利益安全</h3>
+          <ul>
+            <li><strong>太空：</strong>太空将成为未来战争的主战场之一；当前人类主要利用距地球表面约 100—400 千米的近地空间。</li>
+            <li><strong>网络空间：</strong>成为经济社会发展的新支柱和国家安全的<span class="key">新领域</span>，网络攻防能力是国家综合实力的重要组成部分。</li>
+            <li><strong>极地：</strong>南极、北极战略资源丰富、军事价值重大，极地争夺可能影响我国国家安全。</li>
+            <li><strong>深海与生物：</strong>深海资源、生物安全、基因与生物技术等构成新的安全议题。</li>
+            <li><strong>人工智能与数据：</strong>技术竞争、数据主权、算法安全、隐私保护等风险不断上升。</li>
+            <li><strong>核力量：</strong>核力量是维护国家主权和安全的重要战略基石，是防止核讹诈和核威胁的利器。</li>
+            <li><strong>海外利益：</strong>随着“一带一路”建设推进，海外能源资源、市场、战略通道、海外机构与人员面临的风险上升。</li>
+          </ul>
+          <div class="callout">
+            <span class="callout-title">形势判断要“带时间”</span>
+            <p>2025 年《新时代的中国国家安全》白皮书指出，亚太在总体稳定中面临严峻挑战，中国在化解风险中保持稳固坚韧。这类表述要结合时间背景理解，不能把阶段性的形势判断当成永久结论。</p>
+          </div>
+
+          <h3 id="ch2-5"><span class="sec-no">2.5</span>主要国家国防体制与战略动向</h3>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>国家</th><th>国防体制要点</th><th>战略动向</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>美国</td><td>总统兼任武装部队总司令，掌握最高指挥权；集中控制进攻性战略武器和核武器使用权。</td><td>聚焦大国竞争，强化亚太部署；强调“竞争、威慑、取胜”；利用盟友力量；重视网络、太空、电磁等“全球公域”。</td></tr>
+                <tr><td>俄罗斯</td><td>总统是国家元首和武装力量最高统帅；安全会议、议会、政府共同承担安全与国防责任。</td><td>将美国和北约视为主要威胁；优先加强核遏制和空天防御；常规部队注重快速反应与机动。</td></tr>
+                <tr><td>日本</td><td>内阁总理大臣是国防组织最高领导人和三军最高统帅；最高军事决策机构是内阁会议；防卫省及统合幕僚监部负责指挥。</td><td>防卫战略强调“联合机动防卫”；军事部署重心向西南方向转移；重视“岛屿攻击”和灰色地带事态。</td></tr>
+                <tr><td>印度</td><td>总统是武装力量统帅；内阁是最高军事决策机构；国防部负责指挥、管理和协调。</td><td>推行“优势与扩展”军事战略；加强边境军事部署；加大对印度洋的控制力度。</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>美国所说的“<span class="key">全球公域</span>”主要指不受单个国家控制、又为各国所依赖的领域，通常包括海洋、空域、太空和网络空间。</p>
+
+          <h3 id="ch2-6"><span class="sec-no">2.6</span>国际战略形势与全球治理</h3>
+          <h4>国际战略形势</h4>
+          <ul>
+            <li>世界多极化、经济全球化深入发展，国际力量对比更趋均衡。</li>
+            <li>和平、发展、合作、共赢成为时代潮流，但霸权主义、强权政治、单边主义时有抬头。</li>
+            <li>亚太安全形势总体稳定，对话协商处理分歧成为主要政策取向。</li>
+            <li>国际军事竞争日趋激烈，各国调整安全战略、军事战略和军队组织形态。</li>
+            <li>世界正经历“四个历史性变化”：国际力量对比、全球治理体系结构、亚太地缘战略格局、国际经济科技军事竞争格局。</li>
+          </ul>
+          <h4>全球治理的中国方案</h4>
+          <p>构建<span class="key">人类命运共同体</span>，推动建设持久和平、普遍安全、共同繁荣、开放包容、清洁美丽的世界。坚持对话协商、交流互鉴、绿色低碳，推动全球发展倡议、全球安全倡议、全球文明倡议、全球治理倡议。</p>
+          <ul>
+            <li>“一带一路”倡议是构建人类命运共同体的重要实践平台。</li>
+            <li>中国坚持共同、综合、合作、可持续的安全观，反对零和思维和冷战思维。</li>
+            <li>中国始终是世界和平的建设者、全球发展的贡献者、国际秩序的维护者。</li>
+          </ul>
+
+          <div class="inline-quiz" data-inline-quiz="ch2-b"></div>
+        </article>
+      </section>
+
+      <section id="ch3" class="page-section" aria-labelledby="ch3-title">
+        <header class="chapter-head">
+          <p class="section-kicker">CHAPTER 03 · MILITARY THOUGHT</p>
+          <h2 id="ch3-title"><span class="chapter-no">03</span>军事思想</h2>
+          <p class="chapter-lead">军事思想是军事实践的行动指南。本章按“概念—外国—中国古代—毛泽东—新时代”的顺序梳理，重点掌握人物、著作、核心命题及其相互区别。</p>
+          <div class="chapter-meta">
+            <span class="meta-chip">49 道题</span>
+            <span class="meta-chip">《孙子兵法》</span>
+            <span class="meta-chip">毛泽东军事思想</span>
+            <span class="meta-chip">习近平强军思想</span>
+          </div>
+          <nav class="chapter-toc" aria-label="本章目录">
+            <span class="toc-label">本章目录</span>
+            <a href="#ch3-1">军事思想概述</a>
+            <a href="#ch3-2">外国军事思想</a>
+            <a href="#ch3-3">克劳塞维茨与《战争论》</a>
+            <a href="#ch3-4">中国古代军事思想</a>
+            <a href="#ch3-5">毛泽东军事思想</a>
+            <a href="#ch3-6">邓小平、江泽民、胡锦涛</a>
+            <a href="#ch3-7">习近平强军思想</a>
+            <a href="#ch3-8">中外代表著作</a>
+          </nav>
+        </header>
+
+        <article class="prose">
+          <h3 id="ch3-1"><span class="sec-no">3.1</span>军事思想概述</h3>
+          <p><span class="key">军事思想</span>是关于战争、军队和国防问题的理性认识，是人们对军事实践经验的理论总结和概括。它通常包括战争观、战争与军事问题的方法论、作战指导思想和原则、军队建设的指导思想和原则等。</p>
+          <h4>基本特征</h4>
+          <ul>
+            <li>是一种特殊的社会意识形态，受物质生产、战争实践和其他社会意识形态影响。</li>
+            <li><strong>鲜明的阶级性：</strong>不同阶级的军事思想体现各自对战争的不同认识和立场。</li>
+            <li><strong>明显的实践性：</strong>来源于军事实践，军事实践是军事思想发展的动力。</li>
+            <li><strong>时代性：</strong>是特定社会历史条件下的产物。</li>
+            <li><strong>继承性和超前性：</strong>在继承中发展，并具有一定的预见性。</li>
+            <li><strong>多样性和共同性：</strong>既有多样形态，也有对战争与军队客观规律的共性认识。</li>
+          </ul>
+          <h4>指导作用</h4>
+          <ul>
+            <li>军事思想是军事实践的<span class="key">行动指南</span>。</li>
+            <li>是研究各门具体军事学科的<span class="key">理论基础和根本方法</span>。</li>
+            <li>对其他社会实践具有重要借鉴意义。</li>
+          </ul>
+
+          <h3 id="ch3-2"><span class="sec-no">3.2</span>外国军事思想</h3>
+          <h4>历史分期与代表</h4>
+          <ul>
+            <li><strong>古代：</strong>古希腊军事思想散见于希罗多德《希腊波斯战争史》、修昔底德《伯罗奔尼撒战争史》、色诺芬《远征记》等。</li>
+            <li><strong>中世纪：</strong>公元 476 年西罗马帝国灭亡至 1640 年英国资产阶级革命。</li>
+            <li><strong>近代：</strong>1640 年英国资产阶级革命至俄国十月革命，分为资产阶级军事思想和无产阶级军事思想两大体系。</li>
+            <li><strong>资产阶级军事思想：</strong>形成于 17 世纪中叶至 19 世纪中叶，代表有苏沃洛夫《制胜的科学》、若米尼《战争艺术概论》、克劳塞维茨《战争论》、马汉《海权论》、杜黑《制空权》等。</li>
+            <li><strong>无产阶级军事思想：</strong>主要代表是马克思、恩格斯和列宁。</li>
+          </ul>
+          <h4>近现代主要军事理论</h4>
+          <ul>
+            <li><strong>“空中战争”理论（空军制胜论）：</strong>杜黑、米切尔、特伦查德；杜黑《制空权》强调建立独立空军、夺取制空权。</li>
+            <li><strong>“机械化战争”理论（坦克制胜论）：</strong>富勒、艾曼斯贝格尔、戴高乐、古德里安、利德尔·哈特；强调装甲坦克和航空兵的集中突击。</li>
+            <li><strong>“总体战”理论：</strong>鲁登道夫《总体战》；战争针对军队也针对平民，强调经济军事化、突然袭击。</li>
+            <li><strong>“核武器制胜”与威慑理论：</strong>冷战时期美苏围绕核武器和高技术展开军事理论研究，美国将威慑作为国防政策和军事战略的核心。</li>
+            <li><strong>“空海一体战”理论：</strong>美国针对地区强国崛起、传统介入作战受挑战而提出的作战理论。</li>
+          </ul>
+          <p>外国军事思想的发展趋势：军事实践的高科技含量增大，军事思想更新加快；围绕应对局部战争威胁发展；研究方法更加科学化。</p>
+
+          <h3 id="ch3-3"><span class="sec-no">3.3</span>克劳塞维茨与《战争论》</h3>
+          <p>卡尔·冯·克劳塞维茨（1780—1831），普鲁士军事理论家。其《战争论》1832 年问世，被誉为西方资产阶级军事理论的“<span class="key">圣经</span>”，本人被认为是资产阶级军事理论的奠基者。</p>
+          <ul>
+            <li><strong>战争是政治的继续：</strong>战争从孕育到结束始终受政治影响，政治是决定战争性质、目的和进程的重要因素。</li>
+            <li><strong>战争的目的：</strong>消灭敌人、打垮敌人，使敌人无力抵抗。</li>
+            <li><strong>人民战争：</strong>克劳塞维茨肯定人民战争的地位和作用。</li>
+            <li><strong>战略五要素：</strong>精神、物质、数学、地理、统计。</li>
+            <li><strong>集中兵力：</strong>战略上最重要而又最简单的准则是集中兵力。</li>
+            <li><strong>攻防辩证：</strong>进攻和防御是战争中的两种基本作战形式，相互联系、相互转化。</li>
+            <li><strong>向战史学习：</strong>战史是最好的、最有权威、最能说服人的教师。</li>
+          </ul>
+
+          <h3 id="ch3-4"><span class="sec-no">3.4</span>中国古代军事思想</h3>
+          <h4>三个发展时期</h4>
+          <ul>
+            <li><strong>孕育萌生：</strong>夏、商、西周（约公元前 2070—前 770 年），推崇正义战争、强调德胜、从严治军、重计尚谋。</li>
+            <li><strong>系统成熟：</strong>春秋战国（公元前 770—前 221 年），对战争本质作理性思考，形成完整系统的治军之道、全胜之策和丰富的作战理论。</li>
+            <li><strong>后续发展：</strong>秦至前清（公元前 221—1840 年），战略思想更灵活，国防理论、作战思想和治军理论继续发展。</li>
+          </ul>
+          <h4>中国古代军事思想的基本特征</h4>
+          <ul>
+            <li>军事思想的<span class="key">早熟与缓慢发展</span>。</li>
+            <li>非兵家论兵与“舍事言理”的论兵传统。</li>
+            <li>崇尚道义、追求和平的价值取向。</li>
+            <li>贵谋贱战、以智驭力的战争制胜模式。</li>
+          </ul>
+          <div class="callout callout--red">
+            <span class="callout-title">成熟标志</span>
+            <p>对战争本质进行<span class="key">理性思考</span>，是中国古代军事思想成熟的重要标志；《孙子兵法》是中国古代军事思想最具代表性的著作。</p>
+          </div>
+          <h4>孙武与《孙子兵法》</h4>
+          <ul>
+            <li>孙武，春秋末期齐国乐安人，后移居吴国，经伍子胥推荐见吴王阖闾，献兵书，辅佐吴王。</li>
+            <li>《孙子兵法》又名《孙子》，共 <span class="key">13 篇</span>，被誉为“古代第一兵书”，是《武经七书》之首。</li>
+            <li>唐初传入日本，18 世纪下半叶传入欧美，被广泛译介；历代注释者众多。</li>
+          </ul>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>思想</th><th>核心表述</th><th>关键词</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>重战</td><td>“兵者，国之大事，死生之地，存亡之道，不可不察也。”</td><td>战争关系国家存亡</td></tr>
+                <tr><td>慎战</td><td>“亡国不可以复存，死者不可以复生，故明君慎之，良将警之。”</td><td>慎重决策</td></tr>
+                <tr><td>备战</td><td>“无恃其不来，恃吾有以待也；无恃其不攻，恃吾有所不可攻也。”</td><td>有备无患</td></tr>
+                <tr><td>知彼知己</td><td>“知彼知己，百战不殆；不知彼而知己，一胜一负；不知彼不知己，每战必殆。”</td><td>情报与判断</td></tr>
+                <tr><td>谋略制胜</td><td>“兵者，诡道也”；“上兵伐谋”；“不战而屈人之兵，善之善者也”。</td><td>庙算、诡道、全胜</td></tr>
+                <tr><td>治军</td><td>“令之以文，齐之以武，是谓必取。”</td><td>文武兼施、恩威并用</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>孙子的战争观还强调“<span class="key">五事</span>”——道、天、地、将、法，并把“道”放在首位；《孙子兵法》具有朴素唯物论和原始辩证法思想，冲破了“鬼神论”“天命论”的束缚。</p>
+          <h4>《武经七书》</h4>
+          <p>《孙子》《吴子》《司马法》《尉缭子》《六韬》《三略》《唐太宗李卫公问对》。其中《吴子》提出“内修文德，外治武备”“要在强兵”“教戒为先”；《六韬》重视选将、练士和灵活战术；《唐太宗李卫公问对》以李世民与李靖问答形式讨论兵法。</p>
+          <blockquote>不尽知用兵之害者，则不能尽知用兵之利也。</blockquote>
+
+          <div class="inline-quiz" data-inline-quiz="ch3-a"></div>
+
+          <h3 id="ch3-5"><span class="sec-no">3.5</span>毛泽东军事思想</h3>
+          <h4>科学含义与形成发展</h4>
+          <p><span class="key">毛泽东军事思想</span>是以毛泽东为代表的中国共产党人关于中国革命战争、人民军队和国防建设以及军事领域一般规律问题的科学理论体系，是毛泽东思想的重要组成部分；是马列主义普遍原理与中国革命战争和国防建设实际相结合的产物，是中国共产党领导人民及其军队长期军事实践经验的科学总结和集体智慧的结晶。</p>
+          <ul class="timeline">
+            <li><time>1921—1935</time><span class="key">产生时期</span>：从建党到大革命、土地革命战争，开始探索武装斗争和军队建设。</li>
+            <li><time>1935—1945</time><span class="key">形成完整科学体系</span>：长征到达陕北至抗日战争胜利，总结土地革命战争经验并运用于抗日战争。</li>
+            <li><time>1945 年以后</time><span class="key">继续发展</span>：经解放战争、抗美援朝战争和社会主义建设，内容更加丰富。</li>
+          </ul>
+          <p>主要内容包括五个部分：<span class="key">无产阶级战争观和方法论、人民军队、人民战争、人民战争的战略战术、国防建设理论</span>。其中<span class="key">人民战争思想</span>是核心，<span class="key">无产阶级战争观和方法论</span>是理论基础。</p>
+          <h4>无产阶级战争观和方法论</h4>
+          <ul>
+            <li><strong>战争的起源：</strong>战争不是人类社会一开始就有的，而是私有财产和阶级出现以后的社会现象。</li>
+            <li><strong>战争的根源：</strong>深刻根源在于对抗性的经济利益冲突。</li>
+            <li><strong>战争与政治：</strong>战争是政治的继续，战争本身就是政治性质的行动；没有不带政治性的战争。</li>
+            <li><strong>战争与经济：</strong>经济是战争的物质基础，战争依赖于经济；战争的根源在于对抗性的经济利益冲突。</li>
+            <li><strong>战争性质：</strong>拥护正义战争，反对非正义战争。</li>
+            <li><strong>最终目的：</strong>战争的最终目的是消灭战争，消灭战争的方法是用革命战争消灭反革命战争。</li>
+            <li><strong>方法论：</strong>认识和把握战争规律；主观指导符合客观实际；着眼特点、着眼发展；关照全局、把握关节。</li>
+          </ul>
+          <h4>人民战争思想</h4>
+          <ul>
+            <li><strong>含义：</strong>被压迫阶级或被压迫民族为谋求自身解放，发动和依靠广大人民群众进行的战争。</li>
+            <li><strong>基本特性：</strong><span class="key">正义性</span>和<span class="key">群众性</span>。</li>
+            <li><strong>理论基础：</strong>人民群众是战争胜负的决定力量；战争胜负的决定因素是<span class="key">人不是物</span>；战争的正义性是人民战争的政治基础。</li>
+            <li><strong>领导条件：</strong>正义战争能否成为人民战争，还要看领导者是否实行正确的路线和政策。</li>
+          </ul>
+          <div class="callout">
+            <span class="callout-title">人 vs 武器</span>
+            <p>毛泽东指出：“武器是战争的重要因素，但不是决定因素，决定的因素是人不是物。”强调人的作用，不等于否定先进武器和科技；既反对唯武器论，也反对唯意志论。</p>
+          </div>
+          <h4>人民军队思想</h4>
+          <ul>
+            <li>坚持党对军队的绝对领导，实行“党指挥枪”，支部建在连上。</li>
+            <li>全心全意为人民服务是唯一宗旨。</li>
+            <li>政治工作三大原则：官兵一致、军民一致、瓦解敌军。</li>
+          </ul>
+          <h4>人民战争的战略战术</h4>
+          <ul>
+            <li>战略上藐视敌人，战术上重视敌人。</li>
+            <li>保存自己，消灭敌人。</li>
+            <li>实行积极防御，反对消极防御。</li>
+            <li>集中优势兵力，各个歼灭敌人；慎重初战；不打无准备、无把握之仗。</li>
+          </ul>
+          <h4>国防建设理论与历史地位</h4>
+          <p>建设现代化、正规化的国防军；发展国防科技尖端技术，研制原子弹、氢弹、卫星和导弹；坚持积极防御战略方针。毛泽东军事思想开创了农村包围城市、武装夺取政权的道路，创立了新型人民军队，丰富和发展了马列主义人民战争思想，创造了适合中国特点的战略战术。</p>
+
+          <h3 id="ch3-6"><span class="sec-no">3.6</span>邓小平、江泽民、胡锦涛的国防和军队建设思想</h3>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>阶段</th><th>核心判断/目标</th><th>重要内容</th></tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>邓小平新时期军队建设思想</td>
+                  <td><span class="key">和平与发展</span>是时代主题</td>
+                  <td>军队和国防建设指导思想实行战略性转变；以国家利益为最高准则；军队服从、服务国家经济建设大局；建设现代化、正规化的革命军队；走精兵之路；把教育训练提高到战略地位。</td>
+                </tr>
+                <tr>
+                  <td>江泽民国防和军队建设思想</td>
+                  <td>围绕<span class="key">打得赢、不变质</span>两个历史性课题</td>
+                  <td>1993 年把军事斗争准备基点放在打赢现代技术特别是高技术条件下的局部战争；坚持党对军队绝对领导；科技强军；质量建设；依法从严治军；“政治合格、军事过硬、作风优良、纪律严明、保障有力”。</td>
+                </tr>
+                <tr>
+                  <td>胡锦涛国防和军队建设思想</td>
+                  <td>以<span class="key">科学发展观</span>为重要指导方针</td>
+                  <td>履行新世纪新阶段军队历史使命；以人为本；信息化条件下的威慑和实战能力；军民融合式发展；培育当代革命军人核心价值观。</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="small">共同点：都坚持党对军队的绝对领导，坚持人民军队性质宗旨，都把国防和军队建设放在国家发展全局中谋划。</p>
+          <ul>
+            <li><strong>邓小平：</strong>提出“一国两制”“共同开发”的战略构想，强调“科学技术是第一生产力”“尊重知识、尊重人才”。</li>
+            <li><strong>江泽民：</strong>强调“三个代表”重要思想在军事领域的集中体现，坚持走有中国特色的精兵之路。</li>
+            <li><strong>胡锦涛：</strong>提出当代革命军人核心价值观——忠诚于党、热爱人民、报效国家、献身使命、崇尚荣誉。</li>
+          </ul>
+
+          <h3 id="ch3-7"><span class="sec-no">3.7</span>习近平强军思想</h3>
+          <p><span class="key">习近平强军思想</span>是习近平新时代中国特色社会主义思想的重要组成部分，是新时代党的军事思想，是全面推进新时代强军事业的科学指南。<br>学习时结合《习近平强军思想学习纲要（2023 年版）》把握“<span class="key">十一个明确</span>”，注意与政治建军方略的“十个明确”区分。</p>
+          <h4>“十一个明确”主题</h4>
+          <ol>
+            <li>党对军队绝对领导——人民军队建军之本、强军之魂。</li>
+            <li>强国必须强军——巩固国防和强大人民军队是实现中华民族伟大复兴的战略支撑。</li>
+            <li>强军目标——建设一支听党指挥、能打胜仗、作风优良的人民军队。</li>
+            <li>备战打仗——聚焦能打仗、打胜仗，全面加强练兵备战。</li>
+            <li>强军事业总体布局——政治建军、改革强军、科技强军、人才强军、依法治军。</li>
+            <li>改革——强军的必由之路，推进军队组织形态现代化。</li>
+            <li>科技——核心战斗力，坚持自主创新，建设创新型人民军队。</li>
+            <li>人才——强军之道要在得人，锻造德才兼备的高素质、专业化新型军事人才。</li>
+            <li>依法治军——构建中国特色军事法治体系，推动治军方式根本性转变。</li>
+            <li>军民融合——兴国之举、强军之策，巩固提高一体化国家战略体系和能力。</li>
+            <li>作风建设——全面从严治党、全面从严治军，永葆人民军队性质、宗旨、本色。</li>
+          </ol>
+          <h4>军事观和方法论：“五个坚持”</h4>
+          <ul class="mnemonic">
+            <li><b>01</b>坚持政治引领</li>
+            <li><b>02</b>坚持以武止戈</li>
+            <li><b>03</b>坚持积极进取</li>
+            <li><b>04</b>坚持统筹兼顾</li>
+            <li><b>05</b>坚持敢打必胜</li>
+          </ul>
+          <p>强军新“三步走”：2027 年实现建军一百年奋斗目标；2035 年基本实现国防和军队现代化；本世纪中叶把人民军队建成世界一流军队。</p>
+
+          <h3 id="ch3-8"><span class="sec-no">3.8</span>中外军事思想代表著作</h3>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>著作</th><th>作者/时代</th><th>关键记忆</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>《孙子兵法》</td><td>孙武，春秋末期</td><td>13 篇；古代第一兵书；谋略制胜；五事</td></tr>
+                <tr><td>《吴子》</td><td>吴起，战国</td><td>内修文德、外治武备；要在强兵</td></tr>
+                <tr><td>《六韬》</td><td>战国末期，伪托姜尚</td><td>重视选将、练士；灵活战术</td></tr>
+                <tr><td>《唐太宗李卫公问对》</td><td>李世民、李靖</td><td>问答体；奇正、虚实、主客、攻守</td></tr>
+                <tr><td>《战争论》</td><td>克劳塞维茨，普鲁士</td><td>战争是政治的继续；集中兵力</td></tr>
+                <tr><td>《战争艺术概论》</td><td>若米尼，瑞士</td><td>军事理论名著；战争艺术</td></tr>
+                <tr><td>《海权论》</td><td>马汉，美国</td><td>海权对历史的影响；海军战略</td></tr>
+                <tr><td>《制空权》</td><td>杜黑，意大利</td><td>建立独立空军；夺取制空权</td></tr>
+                <tr><td>《总体战》</td><td>鲁登道夫，德国</td><td>战争具有全民性；经济军事化</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="inline-quiz" data-inline-quiz="ch3-b"></div>
+        </article>
+      </section>
+
+      <section id="ch4" class="page-section" aria-labelledby="ch4-title">
+        <header class="chapter-head">
+          <p class="section-kicker">CHAPTER 04 · MODERN WAR</p>
+          <h2 id="ch4-title"><span class="chapter-no">04</span>现代战争</h2>
+          <p class="chapter-lead">从冷兵器到热兵器，从机械化到信息化，战争形态的每次转型都由技术、社会形态和军事需求共同推动。本章把“形态—革命—特征—趋势”连成一条线。</p>
+          <div class="chapter-meta">
+            <span class="meta-chip">39 道题</span>
+            <span class="meta-chip">战争形态</span>
+            <span class="meta-chip">新军事革命</span>
+            <span class="meta-chip">信息化战争</span>
+          </div>
+          <nav class="chapter-toc" aria-label="本章目录">
+            <span class="toc-label">本章目录</span>
+            <a href="#ch4-1">战争的本质、分类与根源</a>
+            <a href="#ch4-2">战争形态的演进</a>
+            <a href="#ch4-3">新军事革命</a>
+            <a href="#ch4-4">机械化战争</a>
+            <a href="#ch4-5">信息化战争</a>
+            <a href="#ch4-6">发展趋势与经典战例</a>
+          </nav>
+        </header>
+
+        <article class="prose">
+          <h3 id="ch4-1"><span class="sec-no">4.1</span>战争的本质、分类与根源</h3>
+          <p><span class="key">战争</span>是国家或政治集团之间为了一定的政治、经济等目的，使用武装力量进行的大规模激烈交战的军事斗争，是解决国家、政治集团、阶级、民族、宗教之间矛盾冲突的最高形式。</p>
+          <h4>战争的主要分类</h4>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>分类标准</th><th>类型</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>政治性质</td><td><span class="key">正义战争</span>、<span class="key">非正义战争</span></td></tr>
+                <tr><td>规模</td><td>全面战争、局部战争</td></tr>
+                <tr><td>主要武器</td><td>常规战争、核战争</td></tr>
+                <tr><td>战争起源</td><td>宗教战争、民族战争、反恐战争、资源战争等</td></tr>
+                <tr><td>主战兵器/技术形态</td><td>冷兵器战争、热兵器战争、机械化战争、信息化战争</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <h4>战争的本质与根源</h4>
+          <ul>
+            <li>战争是<span class="key">政治通过特殊手段的继续</span>；政治决定战争的性质、目的和结局。</li>
+            <li>“政治是不流血的战争，战争是流血的政治”，说明战争与政治不可分割。</li>
+            <li>战争的根源问题，是战争观的基本问题之一。</li>
+            <li>马克思主义认为，战争的深刻根源在于<span class="key">对抗性的经济利益冲突</span>；在阶级存在的条件下，战争与私有财产、阶级分化密切相关。</li>
+            <li>战争依赖经济，经济为战争提供物质基础；战争又会对经济社会造成破坏。</li>
+          </ul>
+          <div class="callout">
+            <span class="callout-title">人、武器与胜负</span>
+            <p>人是战争胜负的决定因素，武器是重要因素。装备先进不等于自动获胜，战争胜负还受政治目标、组织指挥、人员素质、经济保障和国际环境等影响。</p>
+          </div>
+
+          <h3 id="ch4-2"><span class="sec-no">4.2</span>战争形态的演进</h3>
+          <ul class="timeline">
+            <li><time>冷兵器战争 · 约公元前 35 世纪—公元 14 世纪</time>以人的体能效应发挥杀伤作用。经历石器、青铜器、铁器时代；从初始形成、丰富成熟到深入发展，骑兵在后期成为重要力量。</li>
+            <li><time>热兵器战争 · 14 世纪—19 世纪</time>火药、炸药、枪炮成为主要杀伤手段，战争从物理方式转向化学方式；经历初始形成、丰富成熟和快速发展，出现线式战术和工业化武器生产。</li>
+            <li><time>机械化战争 · 20 世纪</time>以坦克、飞机、无线电等机械化武器装备为基础，具有机动快、火力强、范围广、消耗大的特点；一战初露端倪，二战走向成熟。</li>
+            <li><time>信息化战争 · 20 世纪末以来</time>以网络化信息系统和信息化武器装备为基础，在多维空间及认知领域进行，以体系对抗为主要形式。</li>
+          </ul>
+          <p>战争形态的转变不是简单“换武器”，而是技术、理论、组织、人员、保障等整体转型。当前更加强调<span class="key">机械化、信息化、智能化融合发展</span>，不能把三种形态理解为某一年完全替代另一种。</p>
+          <div class="callout callout--ink">
+            <span class="callout-title">旧称补充：高技术战争</span>
+            <p>部分教材和旧题使用“高技术战争”表述，通常指大量使用高技术武器装备的战争。1991 年海湾战争是重要标志之一。它与“信息化战争”有联系也有区别，当前更常用“信息化战争”；答题时应结合教材语境。</p>
+          </div>
+
+          <h3 id="ch4-3"><span class="sec-no">4.3</span>新军事革命</h3>
+          <p><span class="key">新军事革命</span>是以信息技术为核心的军事高技术运用和发展，引起武器装备系统、军事理论、军队体制编制等方面发生重大变革，标志着军事形态由工业时代的机械化军事形态转向信息时代的信息化军事形态。</p>
+          <h4>发展阶段与基本内容</h4>
+          <ul>
+            <li><strong>三个阶段：</strong>观念转变阶段（冷战结束至 20 世纪 90 年代中期）、战略更新阶段、体系调整阶段。</li>
+            <li><strong>本质与核心：</strong><span class="key">信息化</span>；目的是建设信息化军队、打赢信息化战争。</li>
+            <li><strong>“四新”：</strong>创新军事技术、创新体制编制、创新军事理论、创新作战方式。</li>
+            <li><strong>三要素：</strong>先进的军事技术与武器系统、创新的军事理论、部队编成（军队组织结构）。</li>
+          </ul>
+          <h4>中国特色军事革命</h4>
+          <p>既要完成机械化建设任务，又要完成信息化建设任务，即“<span class="key">双重使命</span>”；既要“追赶补差”，又要“跨越争先”；在资金有限条件下发挥后发优势，利用信息技术的通用性，推进武器装备、军事理论和体制编制协调发展。</p>
+          <div class="callout callout--red">
+            <span class="callout-title">核心作用不要答错</span>
+            <p>先进军事技术与武器系统是物质技术基础，<span class="key">创新军事理论</span>起核心作用，部队编成是组织保证。三者相互促进，缺一不可。</p>
+          </div>
+
+          <div class="inline-quiz" data-inline-quiz="ch4-a"></div>
+
+          <h3 id="ch4-4"><span class="sec-no">4.4</span>机械化战争</h3>
+          <p><span class="key">机械化战争</span>是主要使用机械化武器装备及相应作战方法进行的战争，具有机动速度快、火力毁伤强、战场范围广、战争消耗大等特点，是工业时代战争的基本形态。</p>
+          <ul>
+            <li><strong>物质基础：</strong>近代工业革命建立了以机器大生产为基础的军事工业体系。</li>
+            <li><strong>直接动因：</strong>坦克等新式武器的出现；坦克集火力、机动力和防护力于一身。</li>
+            <li><strong>形成与成熟：</strong>第一次世界大战初露端倪；第二次世界大战是战争形态转型为机械化战争的重要标志。</li>
+          </ul>
+          <h4>主要作战样式</h4>
+          <ul>
+            <li><strong>闪击战：</strong>突然发动战争，以最快速度完成作战任务，强调突然、快速、集中使用装甲和航空力量。</li>
+            <li><strong>空袭战：</strong>使用航空器、导弹等从空中对地面、地下、水面、水下目标进行袭击，分为战略、战役、战术空袭。</li>
+            <li><strong>空降战：</strong>空降兵或其他部队搭乘空中输送工具，降落到预定区域作战；分为伞降和机降。</li>
+            <li><strong>封锁战：</strong>隔断敌方与外界联系，或拦阻、限制其机动。</li>
+            <li><strong>登陆战：</strong>亦称两栖作战，对据守岛屿、海岸之敌进行渡海上陆进攻，夺占登陆场。</li>
+          </ul>
+          <p><strong>库尔斯克会战：</strong>1943 年苏德战场的决定性战役之一。德军企图从南北两翼夹击合围库尔斯克突出部，苏军以防御消耗敌军后转入反攻，夺取战略主动权。它体现了机械化战争大规模兵力、火力和装甲突击的高度集中。</p>
+
+          <h3 id="ch4-5"><span class="sec-no">4.5</span>信息化战争</h3>
+          <p><span class="key">信息化战争</span>是依托网络化信息系统，使用信息化武器装备及相应作战方法，在陆、海、空、天和电磁、网络等空间及认知领域进行的以<span class="key">体系对抗</span>为主要形式的战争，是信息时代战争的基本形态。</p>
+          <h4>产生原因</h4>
+          <ul>
+            <li><strong>社会形态转变：</strong>社会是军事的母体，战争形态随社会形态转变而转变。</li>
+            <li><strong>科学技术发展：</strong>信息技术等高新技术的发展是物质基础。</li>
+            <li><strong>军事斗争需要：</strong>以较小代价取得较大利益、“不战而屈人之兵”的追求是直接动力。</li>
+          </ul>
+          <h4>基本特征</h4>
+          <p><strong>表述一：</strong>作战力量数字化、武器系统智能化、指挥系统自动化、战场空间多维化。</p>
+          <p><strong>表述二：</strong>信息资源主导化、武器装备信息化、作战空间多维化、作战节奏快速化、作战要素一体化、作战指挥扁平化、作战行动精确化。</p>
+          <p class="small">两种表述都指向同一个核心：信息成为主导要素，体系对抗取代单一平台对抗。答题时可根据题目选项选择对应表述。</p>
+          <h4>主要作战模式</h4>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>模式</th><th>核心作用对象/手段</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>网络战</td><td>信息网络空间，破坏敌方网络系统和网络信息，保护己方网络系统。</td></tr>
+                <tr><td>电子战</td><td>电磁频谱，利用、削弱或阻止敌方使用电磁频谱，保护己方使用。</td></tr>
+                <tr><td>情报战</td><td>情报信息的侦察获取与反侦察、防获取。</td></tr>
+                <tr><td>太空战</td><td>外层空间，以军事航天力量为主进行的对抗。</td></tr>
+                <tr><td>精确战</td><td>依托精确导航、定位等技术，力求精确打击、减少附带毁伤。</td></tr>
+                <tr><td>心理战</td><td>以人的心理为目标，以信息媒介为武器，分化瓦解敌人、巩固己方阵线。</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <h4>信息化战争的制胜机理</h4>
+          <ul>
+            <li>信息优势是体系对抗的基础；网络化信息系统把传感器、指挥控制与武器平台连接起来。</li>
+            <li>作战体系更强调一体化联合作战，单件装备性能不能代替整个体系效能。</li>
+            <li>作战空间由陆、海、空向太空、电磁、网络和认知领域拓展。</li>
+            <li>精确打击、快速反应、扁平化指挥和一体化保障相互支撑。</li>
+          </ul>
+          <div class="callout callout--red">
+            <span class="callout-title">两个“不等于”</span>
+            <p>技术优势不等于自动获胜；精确制导不等于零伤亡、零附带毁伤。战争胜负还受政治、经济、人员、组织、保障等因素影响。</p>
+          </div>
+
+          <h3 id="ch4-6"><span class="sec-no">4.6</span>信息化战争发展趋势与经典战例</h3>
+          <h4>八个发展趋势</h4>
+          <ol>
+            <li>作战目的：由以“摧毁敌作战能力”为主，向以“剥夺敌作战意志”为主发展。</li>
+            <li>作战力量：由以“综合集成的联合作战力量”为主，向以“体系融合的一体化联合作战力量”为主发展。</li>
+            <li>制胜途径：由以“瘫痪敌作战体系”为主，向以“控制敌决策意志”为主发展。</li>
+            <li>作战形态：由“有形、清晰的直接接触性对抗”，向“无形、模糊的非接触性对抗”发展。</li>
+            <li>作战空间：由“局部多维一体”向“全维一体”发展。</li>
+            <li>作战手段：由以“联合火力的硬摧毁”为主，向以“信息攻击的软打击”为主发展。</li>
+            <li>作战指挥：由以“计划决策”为主，向以“随机决策”为主发展。</li>
+            <li>作战保障：由“分布式按级集约保障”，向“一体化按需精确保障”发展。</li>
+          </ol>
+          <p class="small">“体系瘫痪”理论由美国空军退役上校约翰·沃登在《空中作战》中提出。他借用克劳塞维茨的“重心”概念，强调对作战重心的影响和控制，而非简单摧毁。</p>
+          <h4>经典战例：科索沃战争</h4>
+          <ul>
+            <li>时间：<span class="key">1999 年 3 月 24 日—6 月 10 日</span>。</li>
+            <li>性质：由科索沃民族矛盾直接引发，以美国为首的北约对南联盟发动“联盟力量”行动。</li>
+            <li>主要样式：以空袭与反空袭为主线，陆、海、空、天、电多维一体。</li>
+            <li>标志事件：1999 年 5 月 8 日，北约导弹袭击中国驻南联盟大使馆，造成人员伤亡和馆舍严重毁坏。</li>
+            <li>启示：居安思危、做好战争准备；以劣胜优需要信心和正确战法；空袭与反空袭催生全民防空新模式。</li>
+          </ul>
+          <div class="callout">
+            <span class="callout-title">高技术局部战争时间线</span>
+            <p>海湾战争 1991 年 → 科索沃战争 1999 年 → 阿富汗战争 2001 年 → 伊拉克战争 2003 年。它们是观察信息化战争演进的重要战例，但每次战争的政治背景、技术条件和作战样式并不相同。</p>
+          </div>
+
+          <div class="inline-quiz" data-inline-quiz="ch4-b"></div>
+        </article>
+      </section>
+
+      <section id="ch5" class="page-section" aria-labelledby="ch5-title">
+        <header class="chapter-head">
+          <p class="section-kicker">CHAPTER 05 · INFORMATIONIZED EQUIPMENT</p>
+          <h2 id="ch5-title"><span class="chapter-no">05</span>信息化装备</h2>
+          <p class="chapter-lead">装备不是孤立的平台。本章按“体系—平台—信息系统—武器—支撑技术”理解信息化装备，重点掌握分类、功能、精确制导、新概念武器以及北斗、数据链等高频考点。</p>
+          <div class="chapter-meta">
+            <span class="meta-chip">43 道题</span>
+            <span class="meta-chip">作战平台</span>
+            <span class="meta-chip">综合电子信息系统</span>
+            <span class="meta-chip">精确制导</span>
+          </div>
+          <nav class="chapter-toc" aria-label="本章目录">
+            <span class="toc-label">本章目录</span>
+            <a href="#ch5-1">内涵、分类与特征</a>
+            <a href="#ch5-2">对现代作战的影响</a>
+            <a href="#ch5-3">信息化作战平台</a>
+            <a href="#ch5-4">综合电子信息系统</a>
+            <a href="#ch5-5">信息化杀伤武器</a>
+            <a href="#ch5-6">核生化与新概念武器</a>
+            <a href="#ch5-7">导航定位与数据链</a>
+          </nav>
+        </header>
+
+        <article class="prose">
+          <h3 id="ch5-1"><span class="sec-no">5.1</span>信息化装备的内涵、分类与特征</h3>
+          <p><span class="key">信息化装备</span>是指采用现代信息技术，具有单一或多种信息功能的装备，如精确制导武器、综合电子信息系统，以及加装数据链和相关信息系统的飞机、舰船等。它是复杂技术系统，本身具有体系之意；<span class="key">军事信息系统</span>是信息化装备体系结构的核心。</p>
+          <h4>分类</h4>
+          <ul>
+            <li><strong>按性质：</strong>进攻类、防御类、支援类信息化装备。</li>
+            <li><strong>按功能：</strong>信息化作战平台、信息化武器弹药、信息化电子系统。</li>
+            <li><strong>按杀伤效应：</strong>“硬杀伤”与“软杀伤”，或杀伤性与非杀伤性信息化装备。</li>
+          </ul>
+          <h4>主要特征</h4>
+          <ul>
+            <li><span class="key">信息资源平台化：</span>获取信息优势是战场透明的前提，也是体系对抗的基础。</li>
+            <li><span class="key">战场空间全维化：</span>交战空间拓展为陆、海、空、天、电、网多维战场。</li>
+            <li><span class="key">火力打击精确化：</span>精确制导武器和信息对抗装备使软硬互补的精确打击成为主要毁伤手段。</li>
+            <li><span class="key">作战行动一体化：</span>一体化信息网络支撑各级作战单元同步决策、平行处置多种情况。</li>
+          </ul>
+
+          <h3 id="ch5-2"><span class="sec-no">5.2</span>信息化装备对现代作战的影响</h3>
+          <ul class="mnemonic">
+            <li><b>01</b>作战侦察立体化</li>
+            <li><b>02</b>目标打击精确化</li>
+            <li><b>03</b>行动反应高速化</li>
+            <li><b>04</b>战场防护综合化</li>
+            <li><b>05</b>武器控制智能化</li>
+          </ul>
+          <p>侦察监视从水下声呐到太空卫星形成立体网络，使战场更加透明；精确制导武器把能量精确释放到目标上，提高了打击效率并减少附带毁伤；信息化装备使机动、反应、打击和转移更快；同时，侦察监视全方位、全频谱、全天候，要求作战一方重视综合防护，避免“发难者先遭难”。</p>
+
+          <h3 id="ch5-3"><span class="sec-no">5.3</span>信息化作战平台</h3>
+          <p><span class="key">信息化作战平台</span>是信息化武器及其载体的总称，是以信息化武器控制系统为核心、具有运载、投送和管理控制功能并可作为武器依托的载体部分。</p>
+          <h4>主要功能</h4>
+          <ul>
+            <li><strong>传输：</strong>通过数据链与指挥系统通信，反映战场态势、接受作战命令。</li>
+            <li><strong>探测：</strong>装备雷达、光电等传感器，探测敌方目标并提供目标信息。</li>
+            <li><strong>对抗：</strong>装备侦察、干扰和敌我识别设备，增强自卫和识别能力。</li>
+            <li><strong>定位：</strong>装备导航定位设备，提供位置和时间信息。</li>
+          </ul>
+          <h4>主要分类与代表</h4>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>类别</th><th>代表装备</th><th>关键点</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>陆上平台</td><td>坦克、步兵战车、地空导弹武器系统</td><td>嵌入指挥控制、通信、侦察监视、敌我识别、导航定位和威胁预警等系统</td></tr>
+                <tr><td>海上（水下）平台</td><td>航空母舰、驱逐舰、潜艇</td><td>技术复杂、知识密集，集中反映国家工业水平和科技成就</td></tr>
+                <tr><td>空中平台</td><td>战斗机、轰炸机、预警机、军用直升机</td><td>机动性好、突防能力强，可实施防区外精确打击</td></tr>
+                <tr><td>太空平台</td><td>军用卫星等</td><td>侦察、预警、通信、导航等</td></tr>
+                <tr><td>无人作战平台</td><td>无人机、无人地面车辆、水下无人平台</td><td>侦察、预警、监视、电子干扰、火力打击和后勤保障</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <ul>
+            <li><strong>坦克：</strong>搭载大口径火炮、以直射为主的全装甲有炮塔履带式战斗车辆，具有强大直射火力、高度越野机动性和坚固防护力。</li>
+            <li><strong>步兵战车：</strong>供步兵机动作战用的装甲战斗车辆，由装甲输送车发展而来。</li>
+            <li><strong>航空母舰：</strong>以舰载飞机为主要武器、作为舰载机编队海上活动基地的大型军舰，舰机结合、海空立体、攻防兼备。</li>
+            <li><strong>驱逐舰：</strong>装有导弹、舰炮、鱼雷、深水炸弹和直升机等，能在中远海机动作战的中型水面战斗舰艇。</li>
+            <li><strong>潜艇：</strong>按任务分为战略导弹潜艇和攻击潜艇；按动力分为常规动力潜艇和核动力潜艇。</li>
+            <li><strong>战斗机：</strong>亦称歼击机，以空空导弹、航空火箭弹和航炮为基本武器，具有空战能力。</li>
+            <li><strong>轰炸机：</strong>以空地导弹、航空炸弹、航空鱼雷为基本武器，具有轰炸能力，分战略轰炸机和战术轰炸机。</li>
+            <li><strong>预警机：</strong>集预警、指挥、控制、通信、情报功能于一体，是活动雷达站和空中指挥中心。</li>
+            <li><strong>B-2“幽灵”：</strong>美国隐身战略轰炸机；不加油作战航程约 1.2 万千米，空中加油一次约 1.8 万千米。</li>
+          </ul>
+          <div class="callout callout--red">
+            <span class="callout-title">最新时政</span>
+            <p><span class="key">2025 年 11 月 5 日</span>，我国第一艘电磁弹射型航空母舰<span class="key">福建舰</span>入列。注意区分下水、海试、入列和形成实战能力等不同阶段。</p>
+          </div>
+
+          <h3 id="ch5-4"><span class="sec-no">5.4</span>综合电子信息系统</h3>
+          <p><span class="key">综合电子信息系统</span>也称军事综合信息系统，是 20 世纪 90 年代提出的电子信息装备发展模式，指利用综合集成方法和技术，把多种军事信息系统整合为一个有机的大型军事信息系统。</p>
+          <h4>组成与功能</h4>
+          <ul>
+            <li><strong>按指挥层次：</strong>战略、战役、战术指挥信息系统。</li>
+            <li><strong>按军兵种：</strong>陆军、海军、空军、火箭军指挥信息系统。</li>
+            <li><strong>主要分系统：</strong>指挥控制、预警探测、情报侦察、军事通信及数据链、信息对抗、综合保障等。</li>
+            <li><strong>主要功能：</strong>信息获取、信息处理、信息传输、辅助决策、安全保密、系统对抗。</li>
+          </ul>
+          <h4>主要分系统</h4>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>分系统</th><th>核心任务</th><th>关键词</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>指挥控制系统</td><td>收集处理情报、形成战场态势、辅助决策、下达命令、协调控制</td><td>综合电子信息系统的核心；国家、军兵种、战区联合作战指挥系统</td></tr>
+                <tr><td>预警探测系统</td><td>对陆、海、空、天目标进行搜索、发现、识别、跟踪和预警</td><td>天基、空基、陆基、海基四类；防空预警与反导预警</td></tr>
+                <tr><td>情报侦察系统</td><td>搜集获取、实时处理、传输分发情报</td><td>综合电子信息系统的“耳目”；航天、航空、地面、海上及水下侦察</td></tr>
+                <tr><td>军事通信系统及数据链</td><td>信息存储、传输、处理和管理；实时交换战术数据</td><td>“黏合剂”和“神经中枢”；战略、战役、战术通信</td></tr>
+                <tr><td>信息对抗系统</td><td>信息侦察、信息防御、信息进攻</td><td>电子对抗、网络对抗、光电对抗；软硬结合、网电一体</td></tr>
+                <tr><td>综合保障信息系统</td><td>提供物资、装备、运输、工程和战场环境保障信息</td><td>气象、测绘、后勤装备保障</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p><strong>C4ISR：</strong>指挥、控制、通信、计算机、情报、监视与侦察。综合电子信息系统将传感器、指挥控制和武器平台连接起来，使信息优势转化为决策优势和行动优势。</p>
+          <h4>对武器系统的影响</h4>
+          <ul>
+            <li>陆军武器装备依靠信息系统走向高技术化，呈现高度机械化、电子化和自动化特点。</li>
+            <li>空军作战飞机依靠计算机、雷达等信息化装备发现目标、判断情况、做出决策。</li>
+            <li>海军通过岸基、舰载信息系统把潜艇、舰艇、航空兵和指挥系统连成一体。</li>
+            <li>战略导弹武器系统的发射指挥控制中心是控制和管理的“神经中枢”。</li>
+          </ul>
+
+          <div class="inline-quiz" data-inline-quiz="ch5-a"></div>
+
+          <h3 id="ch5-5"><span class="sec-no">5.5</span>信息化杀伤武器与单兵数字化装备</h3>
+          <p><span class="key">信息化杀伤武器</span>（信息化打击武器）是以信息为基础、以信息技术为支撑、以指挥控制系统为核心，以智能化、网络化、数字化为基本特征，集软杀伤和硬杀伤于一身的一体化武器装备体系，包括单兵数字化装备、精确制导武器、新概念武器等。</p>
+          <h4>单兵数字化装备</h4>
+          <p>单兵数字化装备是士兵在数字化战场上使用的攻击、防护、观察、通信、定位高度集成化、“人机一体化”的多功能装备。常见教材按五个分系统归纳：</p>
+          <ul class="mnemonic">
+            <li><b>01</b>单兵计算机和无线电分系统</li>
+            <li><b>02</b>综合头盔分系统</li>
+            <li><b>03</b>武器分系统</li>
+            <li><b>04</b>综合人体防护分系统</li>
+            <li><b>05</b>电源分系统</li>
+          </ul>
+          <p>另一种展开包括综合式多功能头盔、单兵武器、士兵敌我识别系统、个人计算机、无线电通信系统、士兵被服系统和电源。其发展趋势是<span class="key">轻型化、一体化、智能化、能源多样化</span>。</p>
+
+          <h3 id="ch5-6"><span class="sec-no">5.6</span>精确制导武器、核生化武器与新概念武器</h3>
+          <h4>精确制导武器</h4>
+          <p><span class="key">精确制导武器</span>是采用精确制导技术、直接命中概率较高的武器，分为精确制导导弹和精确制导弹药两大类。导弹依靠自身动力装置推进，由制导系统控制飞行、导向目标，由战斗部、弹体、推进系统、制导系统等组成；精确制导弹药自身多无动力装置，需借助火炮、飞机投掷。</p>
+          <ul>
+            <li><strong>末制导弹药：</strong>有寻的器和控制系统，弹道末段能根据目标位置自行修正或改变弹道；如制导炮弹、制导炸弹、制导雷。</li>
+            <li><strong>末敏弹药：</strong>不能自动跟踪目标，也不能改变飞行弹道，只能在被散布范围内利用自身探测器探测和攻击目标。</li>
+            <li><strong>制导炸弹：</strong>也称灵巧炸弹，有制导装置和空气动力装置操纵，主要有激光制导炸弹和电视制导炸弹。</li>
+          </ul>
+          <p><strong>作战特点：</strong>命中精度高、作战效能高、附带毁伤小、武器射程远、作战效费比高。</p>
+          <p class="small">精确制导武器提高了作战效能，也改变了作战方法和力量对比，但它不是“万能武器”。面对电子干扰、伪装欺骗和体系对抗，其作战效果仍受情报、指挥、保障等因素制约。</p>
+          <h4>核、生、化武器</h4>
+          <ul>
+            <li><strong>核武器：</strong>利用原子核裂变或裂变—聚变反应，瞬时释放巨大能量，造成大规模杀伤破坏效应；包括原子弹、氢弹和特殊性能核弹等。威力以梯恩梯当量表示。</li>
+            <li><strong>核武器杀伤破坏因素：</strong>光辐射、冲击波、早期核辐射、核电磁脉冲和放射性沾染。</li>
+            <li><strong>化学武器：</strong>以毒剂的毒害作用杀伤有生力量，包括毒剂和毒剂前体、化学弹药和施放装置等。</li>
+            <li><strong>生物武器：</strong>利用生物战剂的致病作用杀伤有生力量、毁伤动植物，包括生物战剂、生物弹药和施放装置等。</li>
+          </ul>
+          <div class="callout callout--red">
+            <span class="callout-title">中国核政策</span>
+            <p>在任何时候和任何情况下<span class="key">不首先使用核武器</span>；无条件不对无核武器国家和无核武器区使用或威胁使用核武器；核力量维持在国家安全需要的最低水平。</p>
+          </div>
+          <h4>新概念武器</h4>
+          <p><span class="key">新概念武器</span>是工作原理、毁伤机理和作战运用方式与传统武器有显著不同的各类高技术武器的统称。</p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>类型</th><th>原理/代表</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>定向能武器</td><td>利用定向发射的电磁波束、高能激光束、高能粒子束直接攻击目标；包括激光武器、高功率微波武器、粒子束武器。</td></tr>
+                <tr><td>动能武器</td><td>利用以 5 倍音速以上发射速度飞行的弹头动能直接摧毁目标；包括动能拦截器、电磁发射武器。</td></tr>
+                <tr><td>网络攻防武器</td><td>计算机病毒、高能电磁脉冲、网络嗅探和黑客攻击等。</td></tr>
+                <tr><td>军用机器人与纳米武器</td><td>执行侦察、工程保障、作战等任务；纳米技术推动武器系统超微型化。</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3 id="ch5-7"><span class="sec-no">5.7</span>导航定位与数据链</h3>
+          <h4>导航与定位</h4>
+          <p><span class="key">导航</span>是引导飞机、舰船、车辆或人员按规定路线准时到达目的地的过程；<span class="key">定位</span>是确定物体或点在规定坐标系中位置的过程。定位借助导航系统完成，二者不是同一个概念。</p>
+          <ul>
+            <li><strong>自主式导航：</strong>装在运载体上、能单独产生导航信息，不需要运载体之外的导航设施配合；惯性导航、多普勒导航、地形辅助导航属于此类。</li>
+            <li><strong>GPS：</strong>1995 年达到完全运行能力；基准星座构型为 24 颗卫星、6 个轨道面，不能等同于任一时点的实际在轨总数。</li>
+            <li><strong>北斗三号：</strong><span class="key">2020 年 7 月 31 日</span>建成开通；2020 年 6 月 23 日完成全球组网。</li>
+          </ul>
+          <h4>数据链</h4>
+          <p><span class="key">数据链</span>是按规定的消息格式和通信协议，链接传感器、指挥控制系统和武器平台，实时自动传输战场态势、指挥引导、战术协同、武器控制等格式化数据的战术信息系统。</p>
+          <ul>
+            <li><strong>三个核心要素：</strong>传输信道设备、通信协议、消息格式标准。</li>
+            <li><strong>典型组成：</strong>战术数据系统、加密设备、数据终端设备、无线收发设备。</li>
+            <li><strong>美军 Link 16：</strong>20 世纪 80 年代问世，通信容量、抗干扰力和抗毁性提高，应用从单一军种扩展为三军通用。</li>
+            <li><strong>发展趋势：</strong>高速率、大容量、抗干扰，支撑多武器平台协同作战和“发现即摧毁”的链路。</li>
+          </ul>
+          <div class="callout">
+            <span class="callout-title">装备关系图</span>
+            <p>传感器获取信息 → 通信与数据链传输 → 指挥控制系统处理与决策 → 信息化平台投送 → 精确制导武器打击。考试答题要说明“体系关系”，而不是只列装备名称。</p>
+          </div>
+
+          <div class="inline-quiz" data-inline-quiz="ch5-b"></div>
+        </article>
+      </section>
+
+      <section id="ch6" class="page-section" aria-labelledby="ch6-title">
+        <header class="chapter-head">
+          <p class="section-kicker">CHAPTER 06 · SKILLS & REGULATIONS</p>
+          <h2 id="ch6-title"><span class="chapter-no">06</span>军事技能与法规</h2>
+          <p class="chapter-lead">这一章把军事技能训练、战备常识、人民防空和最新法规时间节点集中起来。内容贴近考试中的“日期、条令、警报、奖励”类送分题。</p>
+          <div class="chapter-meta">
+            <span class="meta-chip">20 道补充题</span>
+            <span class="meta-chip">共同条令</span>
+            <span class="meta-chip">人防警报</span>
+            <span class="meta-chip">法规速查</span>
+          </div>
+          <nav class="chapter-toc" aria-label="本章目录">
+            <span class="toc-label">本章目录</span>
+            <a href="#ch6-1">三大共同条令</a>
+            <a href="#ch6-2">射击与战术训练</a>
+            <a href="#ch6-3">防卫技能与战时防护</a>
+            <a href="#ch6-4">战备基础与应用</a>
+            <a href="#ch6-5">人民防空与警报</a>
+            <a href="#ch6-6">法规更新速查</a>
+          </nav>
+        </header>
+
+        <article class="prose">
+          <h3 id="ch6-1"><span class="sec-no">6.1</span>三大共同条令</h3>
+          <p>三大共同条令是<span class="key">《内务条令》《纪律条令》《队列条令》</span>。2025 年修订的三大共同条令自 <span class="key">2025 年 4 月 1 日</span>起施行。</p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>条令</th><th>主要规范内容</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>《内务条令》</td><td>规范内务建设、军人职责、内部关系和工作生活秩序。</td></tr>
+                <tr><td>《纪律条令》</td><td>维护纪律、实施奖惩的基本依据。</td></tr>
+                <tr><td>《队列条令》</td><td>规范队列动作、队形与指挥。</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <h4>队列训练主要课目</h4>
+          <p>集合、离散，整齐、报数，出列、入列，行进、停止，方向变换。</p>
+          <h4>2025 年《纪律条令》奖励</h4>
+          <ul>
+            <li><strong>战时奖励</strong>（由高至低）：<span class="key">一等战功、二等战功、三等战功、四等战功</span>。</li>
+            <li><strong>平时及重大非战争军事行动奖励</strong>：<span class="key">一等功、二等功、三等功、嘉奖</span>。</li>
+          </ul>
+          <p class="small">记忆：战时称“战功”，平时称“功”；战时多一档“四等战功”，平时最低档是“嘉奖”。</p>
+
+          <h3 id="ch6-2"><span class="sec-no">6.2</span>射击与战术训练</h3>
+          <ul>
+            <li><strong>轻武器：</strong>性能、构造与保养，简易射击学理，武器操作、实弹射击。</li>
+            <li><strong>战术：</strong>单兵战术基础动作、分队战术。</li>
+            <li>理论复习要分清：性能、构造、工作原理、使用保养，以及单兵与分队两个层次。</li>
+            <li>动作训练按学校和承训教官的组织实施，不在网页中模拟实装操作。</li>
+          </ul>
+
+          <div class="inline-quiz" data-inline-quiz="ch6-a"></div>
+
+          <h3 id="ch6-3"><span class="sec-no">6.3</span>防卫技能与战时防护</h3>
+          <ul>
+            <li><strong>训练范围：</strong>格斗基础、战场医疗救护、核生化防护。</li>
+            <li><strong>救护内容：</strong>救护基本知识、个人卫生、意外伤救护、心肺复苏、战场自救互救。</li>
+            <li><strong>防护内容：</strong>防护基本知识、防护装备使用。</li>
+            <li><strong>目标：</strong>提高安全防护能力；理论概念与实际操作应分别掌握。</li>
+          </ul>
+
+          <h3 id="ch6-4"><span class="sec-no">6.4</span>战备基础与应用</h3>
+          <p>战备工作具有<span class="key">全局性、综合性、经常性</span>。战备规定包括日常战备、等级战备、战场建设等。</p>
+          <ul>
+            <li><strong>紧急集合：</strong>部队或分队在紧急情况下，迅速聚集人员并按规定携带装备物资的应急行动。</li>
+            <li><strong>训练课目：</strong>行军拉练、宿营、野外生存、识图用图、电磁频谱监测等，培养判断与应急处置能力。</li>
+            <li><strong>2019 年大纲：</strong>战备规定、紧急集合、行军拉练为<span class="key">必训课目</span>；野外生存、识图用图、电磁频谱监测等为<span class="key">选训课目</span>。</li>
+          </ul>
+
+          <h3 id="ch6-5"><span class="sec-no">6.5</span>人民防空与警报</h3>
+          <p><span class="key">人民防空</span>是指动员和组织人民群众防备敌方空中袭击、消除空袭后果所采取的措施和行动，简称“人防”。人民防空动员是国家发动和组织人民群众防备敌人空袭、消除空袭后果所进行的活动。</p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>警报</th><th>信号</th><th>含义</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>预先警报</td><td><span class="key">鸣 36 秒、停 24 秒，反复 3 遍，时间 3 分钟</span></td><td>发现敌方可能空袭的征候</td></tr>
+                <tr><td>空袭警报</td><td><span class="key">鸣 6 秒、停 6 秒，反复 15 遍，时间 3 分钟</span></td><td>空袭即将或已经开始</td></tr>
+                <tr><td>解除警报</td><td><span class="key">连续鸣响 3 分钟</span></td><td>空袭危险已经解除</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>《人民防空法》规定，一切组织和个人都有依法履行人民防空的义务，包括参加人民防空建设、负担人民防空费用、执行人民防空勤务、保护人民防空设施、参加群众防空组织、接受人民防空教育训练、开展相互救助等。</p>
+
+          <h3 id="ch6-6"><span class="sec-no">6.6</span>法规更新速查</h3>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>法律</th><th>现行版本要点</th><th>施行时间</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>《国防法》</td><td>2020 年 12 月 26 日修订，共 12 章 73 条</td><td><span class="key">2021 年 1 月 1 日</span></td></tr>
+                <tr><td>《兵役法》</td><td>2021 年 8 月 20 日修订，共 11 章 65 条；以志愿兵役为主体，义务兵现役 2 年</td><td><span class="key">2021 年 10 月 1 日</span></td></tr>
+                <tr><td>《国防教育法》</td><td>2024 年 9 月 13 日修订，共 6 章 42 条；每年 9 月第三个星期六为全民国防教育日</td><td><span class="key">2024 年 9 月 21 日</span></td></tr>
+                <tr><td>《国防动员法》</td><td>2026 年修订，共 14 章 82 条；关注能力检验评估、数据服务保障和新兴领域动员力量</td><td><span class="key">2026 年 10 月 1 日</span></td></tr>
+                <tr><td>《反分裂国家法》</td><td>2005 年 3 月 14 日通过，旨在反对和遏制“台独”分裂势力</td><td>公布之日起施行</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="callout callout--red">
+            <span class="callout-title">四个时间点，别写串</span>
+            <p>2021.01.01 国防法 · 2021.10.01 兵役法 · 2024.09.21 国防教育法 · 2026.10.01 国防动员法。再记：2025.04.01 三大共同条令。</p>
+          </div>
+          <p class="small">《国防教育法》还规定，普通高等学校、高中阶段学校应按规定组织学生军事训练，学校加强安全保障，驻地军事机关协助组织实施。大学生既是国防教育的对象，也是国防义务的承担者。</p>
+
+          <div class="inline-quiz" data-inline-quiz="ch6-b"></div>
+        </article>
+      </section>
+
+      <section id="bank" class="page-section" aria-labelledby="bank-title">
+        <header class="chapter-head">
+          <p class="section-kicker">QUESTION BANK · 250 QUESTIONS</p>
+          <div class="bank-intro">
+            <div>
+              <h2 id="bank-title">全题库</h2>
+              <p class="chapter-lead">按题型、章节和作答状态筛选；也可以直接搜索题干、选项、答案或解析。每道题右上角都能手动加入错题本。</p>
+            </div>
+            <p class="bank-tips">单选、多选、判断点击“确定”后即时校对；多选全对才计正确。简答、论述没有答题框，点击“显示答案”自行核对。</p>
+          </div>
+        </header>
+
+        <div class="bank-toolbar">
+          <div class="bank-type-tabs" role="group" aria-label="按题型筛选">
+            <button type="button" class="bank-type-tab is-active" data-bank-type="all" aria-pressed="true">全部 <span class="tab-count">250</span></button>
+            <button type="button" class="bank-type-tab" data-bank-type="single" aria-pressed="false">单项选择 <span class="tab-count">110</span></button>
+            <button type="button" class="bank-type-tab" data-bank-type="multi" aria-pressed="false">多项选择 <span class="tab-count">40</span></button>
+            <button type="button" class="bank-type-tab" data-bank-type="judgment" aria-pressed="false">判断题 <span class="tab-count">55</span></button>
+            <button type="button" class="bank-type-tab" data-bank-type="short" aria-pressed="false">简答题 <span class="tab-count">35</span></button>
+            <button type="button" class="bank-type-tab" data-bank-type="essay" aria-pressed="false">论述题 <span class="tab-count">10</span></button>
+          </div>
+          <div class="bank-filters">
+            <input type="search" id="bankSearch" placeholder="搜索题干、选项、答案或解析" aria-label="搜索题目">
+            <select id="bankChapter" aria-label="按章节筛选">
+              <option value="all">全部章节</option>
+            </select>
+            <select id="bankStatus" aria-label="按作答状态筛选">
+              <option value="all">全部状态</option>
+              <option value="todo">未作答</option>
+              <option value="correct">已答对</option>
+              <option value="wrong">已答错</option>
+              <option value="collected">已加入错题本</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="bank-summary" id="bankSummary"></div>
+        <div class="bank-list" id="bankList"></div>
+        <div class="bank-pagination" id="bankPagination" aria-label="题库分页"></div>
+      </section>
+
+      <section id="sprint" class="page-section" aria-labelledby="sprint-title">
+        <header class="chapter-head">
+          <p class="section-kicker">FINAL SPRINT · 考前速记</p>
+          <h2 id="sprint-title">考前速记</h2>
+          <p class="chapter-lead">进考场前最后看一遍：时间轴、数字清单、易混辨析、主观题答题结构。不要在这里学新知识，只用来唤醒记忆。</p>
+          <nav class="chapter-toc" aria-label="速记目录">
+            <span class="toc-label">速记目录</span>
+            <a href="#sprint-time">时间轴</a>
+            <a href="#sprint-number">数字清单</a>
+            <a href="#sprint-mix">易混辨析</a>
+            <a href="#sprint-essay">主观题结构</a>
+            <a href="#sprint-final">最后提醒</a>
+          </nav>
+        </header>
+
+        <article class="prose">
+          <h3 id="sprint-time"><span class="sec-no">A</span>时间轴：看到年份能秒选</h3>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>时间</th><th>事件</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>1927.08.01</td><td>南昌起义，人民军队诞生</td></tr>
+                <tr><td>1949.04.23</td><td>中国人民解放军海军成立</td></tr>
+                <tr><td>1949.11.11</td><td>中国人民解放军空军成立</td></tr>
+                <tr><td>1966.07.01</td><td>第二炮兵组建</td></tr>
+                <tr><td>1983.04</td><td>中国人民武装警察部队组建成立</td></tr>
+                <tr><td>1997.03.14</td><td>《国防法》首次通过并施行</td></tr>
+                <tr><td>2005.03.14</td><td>《反分裂国家法》通过</td></tr>
+                <tr><td>2010.07.01</td><td>《国防动员法》首次施行</td></tr>
+                <tr><td><span class="key">2014.04.15</span></td><td>总体国家安全观首次提出</td></tr>
+                <tr><td>2015.12.31</td><td>战略支援部队成立</td></tr>
+                <tr><td><span class="key">2020.07.31</span></td><td>北斗三号全球卫星导航系统建成开通</td></tr>
+                <tr><td>2021.01.01</td><td>修订后的《国防法》施行</td></tr>
+                <tr><td>2021.10.01</td><td>修订后的《兵役法》施行</td></tr>
+                <tr><td><span class="key">2024.04.19</span></td><td>撤销战略支援部队番号</td></tr>
+                <tr><td>2024.09.21</td><td>修订后的《国防教育法》施行</td></tr>
+                <tr><td>2025.04.01</td><td>修订后的三大共同条令施行</td></tr>
+                <tr><td>2025.11.05</td><td>福建舰入列</td></tr>
+                <tr><td>2026.10.01</td><td>修订后的《国防动员法》施行</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="small">补充旧题科技常识：1970 年“东方红一号”卫星；2003 年“神舟五号”载人飞船；1994 年《联合国海洋法公约》生效；第一宇宙速度约 7.9 千米/秒；钱学森被誉为“中国导弹之父”。</p>
+
+          <h3 id="sprint-number"><span class="sec-no">B</span>数字清单</h3>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>数字</th><th>对应考点</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>2 年</td><td>义务兵服现役期限</td></tr>
+                <tr><td>18 周岁</td><td>男性公民初次兵役登记年龄</td></tr>
+                <tr><td>12 海里</td><td>领海宽度</td></tr>
+                <tr><td>200 海里</td><td>专属经济区宽度上限</td></tr>
+                <tr><td>14 个</td><td>与我国陆地直接接壤的国家</td></tr>
+                <tr><td>8 个</td><td>与我国大陆架或 200 海里专属经济区相连接的国家</td></tr>
+                <tr><td>1.8 万 / 2.2 万</td><td>海岸线 / 陆地边界长度（千米）</td></tr>
+                <tr><td>960 万 / 300 万</td><td>陆地国土面积 / 管辖海域面积（平方千米）</td></tr>
+                <tr><td>4 个军种 / 4 个兵种</td><td>陆海空火箭军 / 军事航天、网络空间、信息支援、联勤保障部队</td></tr>
+                <tr><td>5 个战区</td><td>东部、南部、西部、北部、中部战区</td></tr>
+                <tr><td>75 / 100</td><td>模拟卷建议时间 75 分钟、满分 100 分</td></tr>
+                <tr><td>13 篇</td><td>《孙子兵法》</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="callout">
+            <span class="callout-title">数字记忆法</span>
+            <p>把“2 年、18 岁、12 海里、200 海里”放在一起记；把“14 个陆邻、8 个海邻、1.8 万海岸线、2.2 万陆地边界、960 万陆地、300 万海域”放在一起记。单选题最爱考混淆项。</p>
+          </div>
+
+          <h3 id="sprint-mix"><span class="sec-no">C</span>易混辨析</h3>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr><th>看到这个</th><th>不要答成那个</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>我国国防类型</td><td>自卫型（不是“防御性国防政策”——那是政策表述）</td></tr>
+                <tr><td>解放军军种</td><td>陆、海、空、火箭军（不是武警、民兵、信息支援部队）</td></tr>
+                <tr><td>解放军兵种</td><td>军事航天、网络空间、信息支援、联勤保障部队（不是军种）</td></tr>
+                <tr><td>武装力量组成</td><td>解放军 + 武警部队 + 民兵</td></tr>
+                <tr><td>政治安全 / 经济安全</td><td>政治安全是根本；经济安全是基础</td></tr>
+                <tr><td>人民安全 / 国际安全</td><td>人民安全是宗旨；促进国际安全是依托</td></tr>
+                <tr><td>战略支援部队</td><td>2015.12.31 成立，2024.04.19 撤销番号</td></tr>
+                <tr><td>信息化战争核心</td><td>信息化（不是单纯增加人数或单件装备）</td></tr>
+                <tr><td>新军事革命三要素</td><td>技术、理论、部队编成（不是无限扩军）</td></tr>
+                <tr><td>新军事革命“四新”</td><td>技术、体制编制、理论、作战方式</td></tr>
+                <tr><td>精确制导武器两大类</td><td>精确制导导弹、精确制导弹药</td></tr>
+                <tr><td>定位 vs 导航</td><td>定位是确定位置；导航是引导运载体沿路线到达目的地</td></tr>
+                <tr><td>自主式导航</td><td>惯性导航不需要外部导航设施配合</td></tr>
+                <tr><td>人民战争核心</td><td>人民战争思想（理论基础是无产阶级战争观和方法论）</td></tr>
+                <tr><td>习近平强军思想</td><td>“十一个明确”不能与政治建军方略“十个明确”互换</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3 id="sprint-essay"><span class="sec-no">D</span>主观题答题结构</h3>
+          <div class="method-grid">
+            <article class="method-card">
+              <span class="method-no">1</span>
+              <h3>概念题</h3>
+              <p>先下定义，再补对象、内容、目的或特征。最后用一句“它是……的重要保障/理论基础/基本形态”收束。</p>
+            </article>
+            <article class="method-card">
+              <span class="method-no">2</span>
+              <h3>简答题</h3>
+              <p>总—分—总：先一句话总述，再分点写关键词，最后用一句话点明意义或区别。每个要点尽量带一个关键词。</p>
+            </article>
+            <article class="method-card">
+              <span class="method-no">3</span>
+              <h3>论述题</h3>
+              <p>提出判断 → 理论依据 → 历史/现实例证 → 辩证分析 → 结论。既写“是什么”，也写“为什么”和“怎么做”。</p>
+            </article>
+          </div>
+          <h4>五类题的常用落点</h4>
+          <ul>
+            <li><strong>国防类：</strong>国家主权、安全、发展利益 + 公民义务 + 法规保障。</li>
+            <li><strong>安全类：</strong>总体国家安全观 + 传统与非传统安全 + 统筹发展和安全。</li>
+            <li><strong>军事思想类：</strong>人物/著作 + 核心命题 + 历史地位或现实意义。</li>
+            <li><strong>战争类：</strong>技术、理论、组织、人员、保障共同作用，技术优势不等于自动胜利。</li>
+            <li><strong>装备类：</strong>平台、信息系统、武器、人员、保障构成体系，信息支持决策、决策指导行动。</li>
+          </ul>
+          <div class="callout callout--red">
+            <span class="callout-title">论述题加分句</span>
+            <p>“既要看到……，也要看到……”；“不能把……简单等同于……”；“技术提供可能，理论指导运用，组织把二者结合起来”；“战争的正义性、人民群众的支持和正确的领导，是人民战争胜利的重要条件”。</p>
+          </div>
+
+          <h3 id="sprint-final"><span class="sec-no">E</span>最后提醒</h3>
+          <ul>
+            <li>先做有把握的客观题，多选题宁慢勿错；<span class="key">多选、少选、错选均不得分</span>。</li>
+            <li>判断题先找绝对化表述，如“只”“必然”“完全相同”“一律”等，再结合教材判断。</li>
+            <li>简答题分点写，论述题要有总论点和小标题；不要只罗列名词。</li>
+            <li>日期、数字、法律名称、人物与著作，是最后阶段性价比最高的记忆点。</li>
+            <li>所有题目都可在“全题库”里按章节复盘；做错的题手动加入错题本，再集中重做。</li>
+          </ul>
+          <blockquote>先建立框架，再记住细节；先理解关系，再背诵结论。</blockquote>
+          <p><a class="btn btn-primary" href="#bank">回到全题库</a> <a class="btn" href="#home">回到首页</a></p>
+        </article>
+      </section>
+
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-row">
+        <div><strong>军事理论 · 复习手册</strong><br>个人学习整理，非官方教材；以任课教师和现行法规为准。</div>
+        <div>公开仓库：<a href="https://github.com/NH123-ai/military-theory-review">NH123-ai / military-theory-review</a></div>
+      </div>
+    </footer>
+  </div>
+
+  <button type="button" class="to-top" id="toTop" aria-label="返回顶部">↑</button>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <dialog id="wrongbook-dialog" aria-labelledby="wbTitle">
+    <div class="dialog-head">
+      <div>
+        <p class="eyebrow">REVIEW FILE</p>
+        <h2 id="wbTitle">错题本</h2>
+        <p>手动收藏的题目，可随时查看答案，也可以合并成一张试卷重做。</p>
+      </div>
+      <button type="button" class="dialog-close" data-close-dialog="wrongbook" aria-label="关闭错题本">×</button>
+    </div>
+    <div class="dialog-body">
+      <div class="wrongbook-toolbar">
+        <div class="summary" id="wbSummary">已收藏 <strong>0</strong> 题</div>
+        <div class="actions">
+          <button type="button" class="btn btn-ghost" data-action="wb-clear">清空错题本</button>
+          <button type="button" class="btn btn-red" data-action="open-redo">错题重做</button>
+        </div>
+      </div>
+      <div class="wb-list" id="wbList"></div>
+    </div>
+  </dialog>
+
+  <dialog id="redo-dialog" class="modal-redo" aria-labelledby="redoTitle">
+    <div class="redo-head">
+      <div>
+        <p class="eyebrow">REDO PAPER</p>
+        <h2 id="redoTitle">错题重做</h2>
+        <p>把当前错题合并成一张可以作答的试卷。</p>
+      </div>
+      <div class="redo-head-actions">
+        <span class="redo-progress" id="redoProgress">已答 0 / 0</span>
+        <button type="button" class="btn btn-ghost" data-action="redo-restart">重新开始</button>
+        <button type="button" class="btn btn-ghost" data-close-dialog="redo">退出</button>
+      </div>
+    </div>
+    <div class="redo-body">
+      <p class="redo-intro">客观题直接作答，点击“确定”即时校对；主观题点击“显示答案”自行核对。重做只使用当前错题本里的题目，不会自动把它们移出。</p>
+      <div class="redo-list" id="redoList"></div>
+    </div>
+  </dialog>
+
+  <script src="assets/questions.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

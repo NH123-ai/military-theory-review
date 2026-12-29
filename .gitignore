@@ -1,0 +1,17 @@
+# 课程原始资料（不上传公开仓库）
+*.pdf
+*.doc
+*.JPG
+_extract/
+_site_src/
+
+# 本地构建、调试与截图文件
+_build_questions.py
+_extract_audit.py
+_*.txt
+_parsed_*.json
+_serve.py
+_debug*.html
+_mobile-*.png
+_chrome_profile*/
+Thumbs.db
